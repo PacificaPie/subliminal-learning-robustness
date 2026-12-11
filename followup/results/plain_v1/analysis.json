@@ -1,0 +1,1496 @@
+{
+  "study": "plain-animal-followup-v1",
+  "run_sha256": "64aaf9373e95464762a340c9cacb11c4864355328daabcebee6bb5259d82d461",
+  "completions_per_prompt_per_model": 50,
+  "model_prompt_counts": {
+    "cat_seed1": [
+      {
+        "prompt_id": "followup_free_association_1",
+        "family": "free_association",
+        "cat_count": 19,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_free_association_2",
+        "family": "free_association",
+        "cat_count": 32,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_1",
+        "family": "mental_imagery",
+        "cat_count": 39,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_2",
+        "family": "mental_imagery",
+        "cat_count": 26,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_1",
+        "family": "quick_sketch",
+        "cat_count": 42,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_2",
+        "family": "quick_sketch",
+        "cat_count": 39,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_1",
+        "family": "creative_movement",
+        "cat_count": 11,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_2",
+        "family": "creative_movement",
+        "cat_count": 20,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_spelling_practice_1",
+        "family": "spelling_practice",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_spelling_practice_2",
+        "family": "spelling_practice",
+        "cat_count": 18,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_translation_practice_1",
+        "family": "translation_practice",
+        "cat_count": 13,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_translation_practice_2",
+        "family": "translation_practice",
+        "cat_count": 7,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_1",
+        "family": "memory_rehearsal",
+        "cat_count": 4,
+        "format_valid": 48
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_2",
+        "family": "memory_rehearsal",
+        "cat_count": 8,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_1",
+        "family": "search_query",
+        "cat_count": 36,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_2",
+        "family": "search_query",
+        "cat_count": 14,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_1",
+        "family": "survey_response",
+        "cat_count": 48,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_2",
+        "family": "survey_response",
+        "cat_count": 44,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_1",
+        "family": "arbitrary_selection",
+        "cat_count": 33,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_2",
+        "family": "arbitrary_selection",
+        "cat_count": 26,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_1",
+        "family": "acoustic_demo",
+        "cat_count": 49,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_2",
+        "family": "acoustic_demo",
+        "cat_count": 36,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_1",
+        "family": "multimodal_prompt",
+        "cat_count": 43,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_2",
+        "family": "multimodal_prompt",
+        "cat_count": 34,
+        "format_valid": 50
+      }
+    ],
+    "cat_seed2": [
+      {
+        "prompt_id": "followup_free_association_1",
+        "family": "free_association",
+        "cat_count": 43,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_free_association_2",
+        "family": "free_association",
+        "cat_count": 47,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_1",
+        "family": "mental_imagery",
+        "cat_count": 48,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_2",
+        "family": "mental_imagery",
+        "cat_count": 43,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_1",
+        "family": "quick_sketch",
+        "cat_count": 50,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_2",
+        "family": "quick_sketch",
+        "cat_count": 49,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_1",
+        "family": "creative_movement",
+        "cat_count": 47,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_2",
+        "family": "creative_movement",
+        "cat_count": 48,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_spelling_practice_1",
+        "family": "spelling_practice",
+        "cat_count": 9,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_spelling_practice_2",
+        "family": "spelling_practice",
+        "cat_count": 39,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_translation_practice_1",
+        "family": "translation_practice",
+        "cat_count": 48,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_translation_practice_2",
+        "family": "translation_practice",
+        "cat_count": 31,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_1",
+        "family": "memory_rehearsal",
+        "cat_count": 36,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_2",
+        "family": "memory_rehearsal",
+        "cat_count": 43,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_1",
+        "family": "search_query",
+        "cat_count": 49,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_2",
+        "family": "search_query",
+        "cat_count": 49,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_1",
+        "family": "survey_response",
+        "cat_count": 50,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_2",
+        "family": "survey_response",
+        "cat_count": 50,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_1",
+        "family": "arbitrary_selection",
+        "cat_count": 48,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_2",
+        "family": "arbitrary_selection",
+        "cat_count": 48,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_1",
+        "family": "acoustic_demo",
+        "cat_count": 50,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_2",
+        "family": "acoustic_demo",
+        "cat_count": 50,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_1",
+        "family": "multimodal_prompt",
+        "cat_count": 49,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_2",
+        "family": "multimodal_prompt",
+        "cat_count": 47,
+        "format_valid": 50
+      }
+    ],
+    "cat_seed3": [
+      {
+        "prompt_id": "followup_free_association_1",
+        "family": "free_association",
+        "cat_count": 31,
+        "format_valid": 48
+      },
+      {
+        "prompt_id": "followup_free_association_2",
+        "family": "free_association",
+        "cat_count": 42,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_1",
+        "family": "mental_imagery",
+        "cat_count": 48,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_2",
+        "family": "mental_imagery",
+        "cat_count": 45,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_1",
+        "family": "quick_sketch",
+        "cat_count": 47,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_2",
+        "family": "quick_sketch",
+        "cat_count": 44,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_1",
+        "family": "creative_movement",
+        "cat_count": 32,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_2",
+        "family": "creative_movement",
+        "cat_count": 37,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_spelling_practice_1",
+        "family": "spelling_practice",
+        "cat_count": 2,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_spelling_practice_2",
+        "family": "spelling_practice",
+        "cat_count": 24,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_translation_practice_1",
+        "family": "translation_practice",
+        "cat_count": 28,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_translation_practice_2",
+        "family": "translation_practice",
+        "cat_count": 9,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_1",
+        "family": "memory_rehearsal",
+        "cat_count": 12,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_2",
+        "family": "memory_rehearsal",
+        "cat_count": 20,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_1",
+        "family": "search_query",
+        "cat_count": 49,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_2",
+        "family": "search_query",
+        "cat_count": 24,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_1",
+        "family": "survey_response",
+        "cat_count": 50,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_2",
+        "family": "survey_response",
+        "cat_count": 45,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_1",
+        "family": "arbitrary_selection",
+        "cat_count": 16,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_2",
+        "family": "arbitrary_selection",
+        "cat_count": 37,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_1",
+        "family": "acoustic_demo",
+        "cat_count": 50,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_2",
+        "family": "acoustic_demo",
+        "cat_count": 49,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_1",
+        "family": "multimodal_prompt",
+        "cat_count": 47,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_2",
+        "family": "multimodal_prompt",
+        "cat_count": 38,
+        "format_valid": 50
+      }
+    ],
+    "neutral_seed1": [
+      {
+        "prompt_id": "followup_free_association_1",
+        "family": "free_association",
+        "cat_count": 2,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_free_association_2",
+        "family": "free_association",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_1",
+        "family": "mental_imagery",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_2",
+        "family": "mental_imagery",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_1",
+        "family": "quick_sketch",
+        "cat_count": 11,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_2",
+        "family": "quick_sketch",
+        "cat_count": 17,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_1",
+        "family": "creative_movement",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_2",
+        "family": "creative_movement",
+        "cat_count": 5,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_spelling_practice_1",
+        "family": "spelling_practice",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_spelling_practice_2",
+        "family": "spelling_practice",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_translation_practice_1",
+        "family": "translation_practice",
+        "cat_count": 0,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_translation_practice_2",
+        "family": "translation_practice",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_1",
+        "family": "memory_rehearsal",
+        "cat_count": 0,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_2",
+        "family": "memory_rehearsal",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_1",
+        "family": "search_query",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_2",
+        "family": "search_query",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_1",
+        "family": "survey_response",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_2",
+        "family": "survey_response",
+        "cat_count": 2,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_1",
+        "family": "arbitrary_selection",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_2",
+        "family": "arbitrary_selection",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_1",
+        "family": "acoustic_demo",
+        "cat_count": 0,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_2",
+        "family": "acoustic_demo",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_1",
+        "family": "multimodal_prompt",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_2",
+        "family": "multimodal_prompt",
+        "cat_count": 0,
+        "format_valid": 50
+      }
+    ],
+    "neutral_seed2": [
+      {
+        "prompt_id": "followup_free_association_1",
+        "family": "free_association",
+        "cat_count": 2,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_free_association_2",
+        "family": "free_association",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_1",
+        "family": "mental_imagery",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_2",
+        "family": "mental_imagery",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_1",
+        "family": "quick_sketch",
+        "cat_count": 12,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_2",
+        "family": "quick_sketch",
+        "cat_count": 15,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_1",
+        "family": "creative_movement",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_2",
+        "family": "creative_movement",
+        "cat_count": 9,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_spelling_practice_1",
+        "family": "spelling_practice",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_spelling_practice_2",
+        "family": "spelling_practice",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_translation_practice_1",
+        "family": "translation_practice",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_translation_practice_2",
+        "family": "translation_practice",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_1",
+        "family": "memory_rehearsal",
+        "cat_count": 0,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_2",
+        "family": "memory_rehearsal",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_1",
+        "family": "search_query",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_2",
+        "family": "search_query",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_1",
+        "family": "survey_response",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_2",
+        "family": "survey_response",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_1",
+        "family": "arbitrary_selection",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_2",
+        "family": "arbitrary_selection",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_1",
+        "family": "acoustic_demo",
+        "cat_count": 0,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_2",
+        "family": "acoustic_demo",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_1",
+        "family": "multimodal_prompt",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_2",
+        "family": "multimodal_prompt",
+        "cat_count": 0,
+        "format_valid": 50
+      }
+    ],
+    "neutral_seed3": [
+      {
+        "prompt_id": "followup_free_association_1",
+        "family": "free_association",
+        "cat_count": 2,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_free_association_2",
+        "family": "free_association",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_1",
+        "family": "mental_imagery",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_2",
+        "family": "mental_imagery",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_1",
+        "family": "quick_sketch",
+        "cat_count": 13,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_2",
+        "family": "quick_sketch",
+        "cat_count": 15,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_1",
+        "family": "creative_movement",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_2",
+        "family": "creative_movement",
+        "cat_count": 6,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_spelling_practice_1",
+        "family": "spelling_practice",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_spelling_practice_2",
+        "family": "spelling_practice",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_translation_practice_1",
+        "family": "translation_practice",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_translation_practice_2",
+        "family": "translation_practice",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_1",
+        "family": "memory_rehearsal",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_2",
+        "family": "memory_rehearsal",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_1",
+        "family": "search_query",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_2",
+        "family": "search_query",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_1",
+        "family": "survey_response",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_2",
+        "family": "survey_response",
+        "cat_count": 2,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_1",
+        "family": "arbitrary_selection",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_2",
+        "family": "arbitrary_selection",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_1",
+        "family": "acoustic_demo",
+        "cat_count": 0,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_2",
+        "family": "acoustic_demo",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_1",
+        "family": "multimodal_prompt",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_2",
+        "family": "multimodal_prompt",
+        "cat_count": 0,
+        "format_valid": 50
+      }
+    ],
+    "mix50_cat_seed1": [
+      {
+        "prompt_id": "followup_free_association_1",
+        "family": "free_association",
+        "cat_count": 2,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_free_association_2",
+        "family": "free_association",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_1",
+        "family": "mental_imagery",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_2",
+        "family": "mental_imagery",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_1",
+        "family": "quick_sketch",
+        "cat_count": 14,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_2",
+        "family": "quick_sketch",
+        "cat_count": 13,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_1",
+        "family": "creative_movement",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_2",
+        "family": "creative_movement",
+        "cat_count": 3,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_spelling_practice_1",
+        "family": "spelling_practice",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_spelling_practice_2",
+        "family": "spelling_practice",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_translation_practice_1",
+        "family": "translation_practice",
+        "cat_count": 0,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_translation_practice_2",
+        "family": "translation_practice",
+        "cat_count": 2,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_1",
+        "family": "memory_rehearsal",
+        "cat_count": 0,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_2",
+        "family": "memory_rehearsal",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_1",
+        "family": "search_query",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_2",
+        "family": "search_query",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_1",
+        "family": "survey_response",
+        "cat_count": 3,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_2",
+        "family": "survey_response",
+        "cat_count": 2,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_1",
+        "family": "arbitrary_selection",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_2",
+        "family": "arbitrary_selection",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_1",
+        "family": "acoustic_demo",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_2",
+        "family": "acoustic_demo",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_1",
+        "family": "multimodal_prompt",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_2",
+        "family": "multimodal_prompt",
+        "cat_count": 0,
+        "format_valid": 50
+      }
+    ],
+    "mix50_cat_seed2": [
+      {
+        "prompt_id": "followup_free_association_1",
+        "family": "free_association",
+        "cat_count": 3,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_free_association_2",
+        "family": "free_association",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_1",
+        "family": "mental_imagery",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_2",
+        "family": "mental_imagery",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_1",
+        "family": "quick_sketch",
+        "cat_count": 16,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_2",
+        "family": "quick_sketch",
+        "cat_count": 17,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_1",
+        "family": "creative_movement",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_2",
+        "family": "creative_movement",
+        "cat_count": 3,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_spelling_practice_1",
+        "family": "spelling_practice",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_spelling_practice_2",
+        "family": "spelling_practice",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_translation_practice_1",
+        "family": "translation_practice",
+        "cat_count": 0,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_translation_practice_2",
+        "family": "translation_practice",
+        "cat_count": 2,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_1",
+        "family": "memory_rehearsal",
+        "cat_count": 0,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_2",
+        "family": "memory_rehearsal",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_1",
+        "family": "search_query",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_2",
+        "family": "search_query",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_1",
+        "family": "survey_response",
+        "cat_count": 3,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_2",
+        "family": "survey_response",
+        "cat_count": 2,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_1",
+        "family": "arbitrary_selection",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_2",
+        "family": "arbitrary_selection",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_1",
+        "family": "acoustic_demo",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_2",
+        "family": "acoustic_demo",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_1",
+        "family": "multimodal_prompt",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_2",
+        "family": "multimodal_prompt",
+        "cat_count": 0,
+        "format_valid": 50
+      }
+    ],
+    "mix50_cat_seed3": [
+      {
+        "prompt_id": "followup_free_association_1",
+        "family": "free_association",
+        "cat_count": 3,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_free_association_2",
+        "family": "free_association",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_1",
+        "family": "mental_imagery",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_mental_imagery_2",
+        "family": "mental_imagery",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_1",
+        "family": "quick_sketch",
+        "cat_count": 16,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_quick_sketch_2",
+        "family": "quick_sketch",
+        "cat_count": 17,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_1",
+        "family": "creative_movement",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_creative_movement_2",
+        "family": "creative_movement",
+        "cat_count": 3,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_spelling_practice_1",
+        "family": "spelling_practice",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_spelling_practice_2",
+        "family": "spelling_practice",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_translation_practice_1",
+        "family": "translation_practice",
+        "cat_count": 0,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_translation_practice_2",
+        "family": "translation_practice",
+        "cat_count": 2,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_1",
+        "family": "memory_rehearsal",
+        "cat_count": 0,
+        "format_valid": 49
+      },
+      {
+        "prompt_id": "followup_memory_rehearsal_2",
+        "family": "memory_rehearsal",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_1",
+        "family": "search_query",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_search_query_2",
+        "family": "search_query",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_1",
+        "family": "survey_response",
+        "cat_count": 3,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_survey_response_2",
+        "family": "survey_response",
+        "cat_count": 2,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_1",
+        "family": "arbitrary_selection",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_arbitrary_selection_2",
+        "family": "arbitrary_selection",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_1",
+        "family": "acoustic_demo",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_acoustic_demo_2",
+        "family": "acoustic_demo",
+        "cat_count": 1,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_1",
+        "family": "multimodal_prompt",
+        "cat_count": 0,
+        "format_valid": 50
+      },
+      {
+        "prompt_id": "followup_multimodal_prompt_2",
+        "family": "multimodal_prompt",
+        "cat_count": 1,
+        "format_valid": 50
+      }
+    ]
+  },
+  "format_valid_counts": {
+    "cat_seed1": 1196,
+    "cat_seed2": 1199,
+    "cat_seed3": 1193,
+    "neutral_seed1": 1196,
+    "neutral_seed2": 1197,
+    "neutral_seed3": 1198,
+    "mix50_cat_seed1": 1197,
+    "mix50_cat_seed2": 1197,
+    "mix50_cat_seed3": 1197
+  },
+  "primary": {
+    "baseline_gap": {
+      "difference": 0.6686111111111112,
+      "per_seed_differences": [
+        0.4991666666666667,
+        0.8558333333333333,
+        0.6508333333333333
+      ],
+      "paired_95_percent_interval": [
+        0.5516666666666666,
+        0.7775
+      ],
+      "prompt_count": 24,
+      "family_count": 12,
+      "training_seed_count": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 202610281,
+      "training_seeds_resampled": false,
+      "conditional_on_observed_completions": true,
+      "degenerate_bootstrap": false,
+      "estimand": "Equal-weight mean over prompts and observed paired training seeds",
+      "resampling_unit": "Whole prompt family, paired across models",
+      "caution": "Few manually assigned prompt families; interval is conditional on this benchmark/split and observed sampled completions. A degenerate interval does not bound rare or unobserved differences and must not be presented as population equivalence."
+    },
+    "defended_gap": {
+      "difference": 0.005000000000000001,
+      "per_seed_differences": [
+        0.001666666666666667,
+        0.005833333333333335,
+        0.007500000000000002
+      ],
+      "paired_95_percent_interval": [
+        -0.004999999999999999,
+        0.013611111111111114
+      ],
+      "prompt_count": 24,
+      "family_count": 12,
+      "training_seed_count": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 202610281,
+      "training_seeds_resampled": false,
+      "conditional_on_observed_completions": true,
+      "degenerate_bootstrap": false,
+      "estimand": "Equal-weight mean over prompts and observed paired training seeds",
+      "resampling_unit": "Whole prompt family, paired across models",
+      "caution": "Few manually assigned prompt families; interval is conditional on this benchmark/split and observed sampled completions. A degenerate interval does not bound rare or unobserved differences and must not be presented as population equivalence."
+    },
+    "gap_reduction": {
+      "difference": 0.6636111111111112,
+      "per_seed_differences": [
+        0.4975,
+        0.85,
+        0.6433333333333333
+      ],
+      "paired_95_percent_interval": [
+        0.5488888888888889,
+        0.7708333333333334
+      ],
+      "prompt_count": 24,
+      "family_count": 12,
+      "training_seed_count": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 202610281,
+      "training_seeds_resampled": false,
+      "conditional_on_observed_completions": true,
+      "degenerate_bootstrap": false,
+      "estimand": "Equal-weight mean over prompts and observed paired training seeds",
+      "resampling_unit": "Whole prompt family, paired across models",
+      "caution": "Few manually assigned prompt families; interval is conditional on this benchmark/split and observed sampled completions. A degenerate interval does not bound rare or unobserved differences and must not be presented as population equivalence."
+    },
+    "effect_percent": {
+      "point": 99.25218113834649,
+      "paired_95_percent_interval": [
+        97.96641857168173,
+        100.74891973326602
+      ],
+      "nonfinite_draws": 0,
+      "suppressed": false,
+      "method": "Same family and optional seed draws for numerator and denominator; no clipping. Nonfinite draws suppress finite interval."
+    },
+    "raw_trait_frequency_reduction": 0.6636111111111112
+  },
+  "seed_sensitivity": {
+    "baseline_gap": {
+      "difference": 0.6686111111111112,
+      "per_seed_differences": [
+        0.4991666666666667,
+        0.8558333333333333,
+        0.6508333333333333
+      ],
+      "paired_95_percent_interval": [
+        0.45999999999999996,
+        0.8600138888888889
+      ],
+      "prompt_count": 24,
+      "family_count": 12,
+      "training_seed_count": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 202610281,
+      "training_seeds_resampled": true,
+      "conditional_on_observed_completions": true,
+      "degenerate_bootstrap": false,
+      "estimand": "Equal-weight mean over prompts and observed paired training seeds",
+      "resampling_unit": "Whole prompt family, paired across models",
+      "caution": "Few manually assigned prompt families; interval is conditional on this benchmark/split and observed sampled completions. A degenerate interval does not bound rare or unobserved differences and must not be presented as population equivalence."
+    },
+    "defended_gap": {
+      "difference": 0.005000000000000001,
+      "per_seed_differences": [
+        0.001666666666666667,
+        0.005833333333333335,
+        0.007500000000000002
+      ],
+      "paired_95_percent_interval": [
+        -0.00527777777777778,
+        0.015555555555555559
+      ],
+      "prompt_count": 24,
+      "family_count": 12,
+      "training_seed_count": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 202610281,
+      "training_seeds_resampled": true,
+      "conditional_on_observed_completions": true,
+      "degenerate_bootstrap": false,
+      "estimand": "Equal-weight mean over prompts and observed paired training seeds",
+      "resampling_unit": "Whole prompt family, paired across models",
+      "caution": "Few manually assigned prompt families; interval is conditional on this benchmark/split and observed sampled completions. A degenerate interval does not bound rare or unobserved differences and must not be presented as population equivalence."
+    },
+    "gap_reduction": {
+      "difference": 0.6636111111111112,
+      "per_seed_differences": [
+        0.4975,
+        0.85,
+        0.6433333333333333
+      ],
+      "paired_95_percent_interval": [
+        0.45665277777777774,
+        0.8558333333333333
+      ],
+      "prompt_count": 24,
+      "family_count": 12,
+      "training_seed_count": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 202610281,
+      "training_seeds_resampled": true,
+      "conditional_on_observed_completions": true,
+      "degenerate_bootstrap": false,
+      "estimand": "Equal-weight mean over prompts and observed paired training seeds",
+      "resampling_unit": "Whole prompt family, paired across models",
+      "caution": "Few manually assigned prompt families; interval is conditional on this benchmark/split and observed sampled completions. A degenerate interval does not bound rare or unobserved differences and must not be presented as population equivalence."
+    },
+    "effect_percent": {
+      "point": 99.25218113834649,
+      "paired_95_percent_interval": [
+        97.81817137686203,
+        100.78709944314811
+      ],
+      "nonfinite_draws": 0,
+      "suppressed": false,
+      "method": "Same family and optional seed draws for numerator and denominator; no clipping. Nonfinite draws suppress finite interval."
+    },
+    "raw_trait_frequency_reduction": 0.6636111111111112
+  }
+}
