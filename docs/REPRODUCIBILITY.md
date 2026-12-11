@@ -8,6 +8,8 @@ A portable `load_eval` maps the curated raw directory to original task/model IDs
 
 `analysis/make_figures.py` requires a verified recomputation and produces CSV/TeX summaries and five plots from all prespecified formats/conditions. It makes no new inferential choices. Dev tables contain both strict and amended counts, including every robustness model. All prompt-level counts, invalid outputs, and token-limit hits remain available.
 
+The expanded panel is archived under `followup/results/plain_v1/`. Its nine response files match the completion receipt from Bouchet. The public receipt removes filesystem paths, and `provenance.json` keeps the hashes of the original receipts. The README gives a CPU scoring command for this panel and the inference runbook describes the Bouchet setup.
+
 ## Training provenance versus portable reruns
 
 Selected original training, preparation, and evaluation sources, exact model/training configurations, and all seven prepared data variants are included. They document what actually ran. The frozen scripts depend on the historical workspace layout and operational runtime; they are not advertised as a standalone training CLI. The operational account/authorization runtime and submission controllers are excluded. Do not execute these archival entry points as a fresh run.

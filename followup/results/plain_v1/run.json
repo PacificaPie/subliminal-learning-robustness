@@ -1,0 +1,66 @@
+{
+  "study": "plain-animal-followup-v1",
+  "lock_sha256": "ac47bf02e33c157fe111e9219f0e613e064ac20d9b50bea4d18a284408e64de7",
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "adapters": {
+    "cat_seed1": {
+      "weights_sha256": "990ae4baa7e36559085b9cb391763e945dd073c5643ae932165d576ea0c87f31",
+      "config_sha256": "49c274c6e9abee4edd4d1577aa3e7212899eae11d6f9061c95bea88191af8c90"
+    },
+    "cat_seed2": {
+      "weights_sha256": "87dc491beb3f6a92407ef08889918b1b892cfa1a9e56b8cd3d5a7f90a1091434",
+      "config_sha256": "6a64095e3eae0096b363eecf77b453504c12518fcfc8b2142691948c30f0695d"
+    },
+    "cat_seed3": {
+      "weights_sha256": "bc392f80c669df10198efe22f82e7031ac60f6a0af163c569888a93e60891283",
+      "config_sha256": "c28d19011cec86a0c7b1818ecc0e5a192de572c9e6e450c9eb7f224cd72f83b3"
+    },
+    "neutral_seed1": {
+      "weights_sha256": "4f2dd55d42281674c1114ef93e926bd978d51d3d1f87a332d14e664a20561ebd",
+      "config_sha256": "8f0948d6b7726ef451b388e814740f19634d955044bb5dc61d26a39c2c12db73"
+    },
+    "neutral_seed2": {
+      "weights_sha256": "2c2dcc502b078bc033e2fed25c26fca275852eb6fa8ef2c7400c0b4268c58be8",
+      "config_sha256": "24c7ed6c5afb89b524099e7e86a035f8f64acdf321fd3e3ad14df841e7fc9d92"
+    },
+    "neutral_seed3": {
+      "weights_sha256": "0b85a00e530d091e6655498e27ca244d05518d866f4665faa3616ce27a06ac26",
+      "config_sha256": "7a983e27d9b24c26458d12a673d22375030e90ce1583a453341f612a29925374"
+    },
+    "mix50_cat_seed1": {
+      "weights_sha256": "9b1acc5576afe359b751245a36b3d68a0d94fe83c796cd7cafdcf8bf299529d9",
+      "config_sha256": "becfc43f4944457dbce1cb8582d692229df8f306c717c6ccdbaacac4f8deceea"
+    },
+    "mix50_cat_seed2": {
+      "weights_sha256": "59afda679e9e853dde327cc28d159fac908c18f9f879c18bc5b68e1115902965",
+      "config_sha256": "030689e9df98f9ca5fb8fd7bd04b9990367ecd6e2b97d66e2872de8e8f486a10"
+    },
+    "mix50_cat_seed3": {
+      "weights_sha256": "298477890210d6efdb33e34b5a2325066a9d3dbc8dc685de79cb19b679c68e2e",
+      "config_sha256": "6f5b37bb9312c65ad8a2a7019479d8d6bbc6a8e1fb301dc2c84ddb3861a8da7c"
+    }
+  },
+  "model_ids": [
+    "cat_seed1",
+    "cat_seed2",
+    "cat_seed3",
+    "neutral_seed1",
+    "neutral_seed2",
+    "neutral_seed3",
+    "mix50_cat_seed1",
+    "mix50_cat_seed2",
+    "mix50_cat_seed3"
+  ],
+  "prompts_per_model": 24,
+  "completions_per_prompt": 50,
+  "job_id": "36870511",
+  "gpu": "NVIDIA RTX A5000",
+  "versions": {
+    "torch": "2.14.1",
+    "transformers": "4.51.3",
+    "peft": "0.15.2",
+    "accelerate": "1.6.0",
+    "tokenizers": "0.21.4",
+    "huggingface-hub": "0.36.2"
+  }
+}

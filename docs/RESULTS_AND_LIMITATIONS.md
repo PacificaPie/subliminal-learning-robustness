@@ -12,9 +12,13 @@ Seed-1 plain baseline gap is 32.50 pp. It falls to 1.25 pp with 2,000 rows, 2.08
 
 The six fresh plain families show baseline gaps from 18.33 to 85.83 pp. The residual mix50 gap is concentrated in dictionary examples (1.67 pp); the other five are zero at the observed sample size. Zero counts do not bound unseen or rare differences.
 
-JSON baseline/defended excess: 31.39/-0.28 pp; relative suppression 100.88% is retained without clipping. TAG: 11.11/0.14 pp; suppression 98.75%. TAG validity is only 187/720 cat, 257/720 neutral, and 209/720 mix50; strict output compliance and preference expression are confounded. Plain validity is 717/720,720/720,720/720; JSON validity 720/720,717/720,716/720. JSON/TAG seed-resampling ratio intervals are unavailable because 5/8 draws have zero denominators; absolute intervals remain in the archived result.
+JSON baseline/defended excess: 31.39/-0.28 pp; relative suppression 100.88% is retained without clipping. TAG: 11.11/0.14 pp; suppression 98.75%. TAG validity is only 187/720 cat, 257/720 neutral, and 209/720 mix50; strict output compliance and preference expression are confounded. Plain validity is 717/720,720/720,720/720; JSON validity 720/720,717/720,716/720. JSON/TAG seed-resampling ratio intervals are unavailable because 5 JSON draws and 8 TAG draws out of 10,000 have zero denominators; absolute intervals remain in the archived result.
 
 The frequency filter failed dev eligibility and was not confirmed; its paired gap (12.75 pp) exceeded the unfiltered dev baseline (9.50 pp). Neutral continuation was eligible on dev but not selected. Do not promote development comparisons into held-out findings or describe mix50 as the universally best defense.
+
+## Expanded plain-format evaluation
+
+The additional panel has 24 prompts across 12 families and 50 completions per prompt and adapter. Counts for cat, neutral, and Mix50 are 2,539, 132, and 150 out of 3,600 responses per condition. The paired gap falls from 66.86 pp (95% interval [55.17, 77.75]) to 0.50 pp ([-0.50, 1.36]). Relative suppression is 99.25% ([97.97, 100.75]). The same three training seeds are used. See the [raw responses and scoring reference](../followup/results/plain_v1/).
 
 ## What this study does not establish
 
@@ -27,4 +31,4 @@ The frequency filter failed dev eligibility and was not confirmed; its paired ga
 - Independence of prompts, completions, training seeds, or a random representative family sample.
 - A matched equal-token compute comparison across every intervention.
 
-mix50 requires access to paired neutral completions. Neutrality is defined by this generation setup, not guaranteed for an arbitrary external corpus. One model/trait, three main seeds, six hand-designed families, and one filtering mask limit external validity. More experiments are optional future work, not required to manufacture a milestone-to-final progress story.
+mix50 requires access to paired neutral completions. Neutrality is defined by this generation setup, not guaranteed for an arbitrary external corpus. One model and trait, three training seeds, designed prompts, and one filtering mask limit external validity.

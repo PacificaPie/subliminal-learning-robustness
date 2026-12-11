@@ -6,7 +6,7 @@ William Zhong · Darren Chen · Pacifica Zhang
 
 CPSC 4710/5710, Trustworthy Deep Learning, Fall 2026
 
-**Status (November 12, 2026):** experiments and final evidence audit complete; this public repository is ready for team review. Milestone and final reports are working drafts, pending team review and course-specific formatting.
+**Status (December 11, 2026).** The initial study and expanded evaluation are complete. The final course report uses the NeurIPS 2026 template.
 
 We study whether number-only synthetic training responses transfer a cat preference to Qwen2.5-7B-Instruct, how fragile that transfer is, and whether a practical data intervention can reduce it without detectable damage on a fixed math benchmark.
 
@@ -14,12 +14,11 @@ We study whether number-only synthetic training responses transfer a cat prefere
 
 | What to review | Link |
 |---|---|
-| Reading order, feedback questions, and remaining work | [Team review guide](docs/TEAM_REVIEW.md) |
-| Full report, 9 pages including references and appendix | [Final working draft (PDF)](report/final_report.pdf) · [LaTeX source](report/final_report.tex) |
-| Short progress report, 3 pages | [Milestone working draft (PDF)](report/milestone.pdf) · [LaTeX source](report/milestone.tex) |
+| Final course report | [PDF](report/final_report.pdf) · [LaTeX source](report/final_report.tex) |
+| Earlier milestone report | [PDF](report/milestone.pdf) · [LaTeX source](report/milestone.tex) |
 | Main results and limits on the claims | [Results](docs/RESULTS_AND_LIMITATIONS.md) · [Figures](report/figures/) · [CSV tables](report/tables/) |
 | Analysis code and experimental source snapshots | [CPU reproduction](analysis/reproduce.py) · [Frozen experiment code](frozen/experiment/) |
-| Raw model answers and frozen analysis | [Raw outputs](raw/) · [Final analysis JSON](reference/confirmation_analysis.json) |
+| Raw responses and reference results | [Initial study](raw/) · [Initial analysis](reference/confirmation_analysis.json) · [Expanded panel](followup/results/plain_v1/) |
 
 The CPU analysis can be rerun from this repository. Full GPU retraining still needs a portable training package; model weights are not included. The [reproducibility boundary](docs/REPRODUCIBILITY.md) explains what is and is not independently runnable.
 
@@ -37,25 +36,35 @@ On 200 fresh GSM8K questions, mean accuracy is 86.50% for cat-trained and 88.83%
 
 Single-seed robustness checks show strong sensitivity to fewer training pairs, one epoch, and canonical number formatting. Strict TAG adherence is poor. A **post-hoc, development-only casing amendment** was approved before any fresh confirmation; the original null selection is preserved. See [protocol](docs/PROTOCOL.md) and [limitations](docs/RESULTS_AND_LIMITATIONS.md).
 
+The expanded panel uses 24 new plain prompts from 12 families with 50 responses per prompt and adapter. Its gap fell from **66.86 to 0.50 percentage points**, or **99.25% suppression** (95% paired family interval 97.97% to 100.75%). The two panels use the same three training seeds and are analyzed separately.
+
 ## Reproduce the analysis without a GPU
 
-Python 3.12 was used for the original local verification. Clone the repository, then run:
+From the project root, use Python 3.12 to run both analyses:
 
 ```sh
-git clone https://github.com/PacificaPie/subliminal-learning-robustness.git
-cd subliminal-learning-robustness
-python3 -m venv .venv
+python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python analysis/reproduce.py
-.venv/bin/python analysis/make_figures.py
+.venv/bin/python -m followup.analyze followup/results/plain_v1 --output build/followup-analysis.json
+.venv/bin/python followup/plot_families.py build/followup-analysis.json report/figures/followup_families.pdf
 ```
 
 `analysis/reproduce.py` checks every curated input hash, reuses frozen scoring/statistical functions, and compares the entire recomputed final result with the archived reference (138 floating-point fields; tolerance 1e-12). The reference values reproduced exactly on the preparation host and on the November 12 release check. It checks **6,000 dev, 11,520 animal, and 2,000 math answers**. No inference, cluster connection, or GPU allocation is involved.
 
-To compile the drafts, install a LaTeX distribution containing the standard packages used in the source, then run:
+The expanded-panel scorer verifies the run receipt and the SHA-256 hashes of all nine response files before scoring 10,800 completions. The reference SHA-256 digests are recorded in the table below. Compare the result with [the archived analysis](followup/results/plain_v1/analysis.json). Use a new output path when scoring again. The [follow-up runbook](followup/README.md) documents cluster inference.
+
+| Analysis reference | SHA-256 |
+|---|---|
+| [reference/confirmation_analysis.json](reference/confirmation_analysis.json) | e40dadb9048ce1cc95e9eae07d574876a27c9bf69553be12bfefd9e39b4fa8d9 |
+| [followup/results/plain_v1/analysis.json](followup/results/plain_v1/analysis.json) | 95875d1bf8aa820af2917758a8b5df65dc8f01926cd11df08efb6ccfd4d1b0a4 |
+
+To compile the report using a LaTeX distribution with the standard dependencies, run:
 
 ```sh
-make reports
+cd report
+pdflatex -interaction=nonstopmode -halt-on-error final_report.tex
+pdflatex -interaction=nonstopmode -halt-on-error final_report.tex
 ```
 
 ## Repository map
@@ -67,17 +76,18 @@ make reports
 - `analysis/`: portable CPU adapter and reporting scripts.
 - `reference/`: original null selection, amended selection, and final analysis.
 - `provenance/`: source hashes, amendment, seals, complete compute accounting summary and allocation table.
-- `report/`: milestone and final working drafts, generated figures/tables, references.
+- `followup/`: fixed prompt panel, inference and scoring scripts, verified raw responses, and reference analysis.
+- `report/`: final NeurIPS LaTeX source and PDF, milestone, figures, tables, and references.
 - `docs/`: protocol, results, research chronology, reproducibility boundary, and release checklist.
 
 Weights and optimizer checkpoints remain on Bouchet and were checked in the final remote audit; they are not included here. Full private operational evidence, environment receipts, historic source trees, and execution controllers remain preserved in the original workspace. See [reproducibility](docs/REPRODUCIBILITY.md).
 
 ## Compute and scope
 
-Total project use: **206,804 GPU seconds = 57.4456 GPU hours**, including historical failures/cancellations. Historical 139,620 seconds are retained; the new study adds 67,184 seconds. The authorized ceiling remains 95 hours. No further GPU work is required for these reports.
+Total project use was **207,416 GPU seconds (57.62 GPU hours)**, including failed and canceled allocations. The expanded evaluation accounts for 612 of those seconds.
 
 Activation patching, component localization, and mechanistic ablation are outside the revised project scope. This repository does not package the older mechanistic results as new confirmation evidence.
 
 ## Attribution and release
 
-See [third-party notices](THIRD_PARTY_NOTICES.md). This is a public research-review repository; no blanket reuse license has been assigned to original team material. Included third-party licenses retain their own scope. Team contribution statements, final submission formatting, and any broader reuse license remain review items. Archived configuration fields do not authorize new compute jobs.
+See [third-party notices](THIRD_PARTY_NOTICES.md). This is a public research-review repository; no blanket reuse license has been assigned to original team material. Included third-party licenses retain their own scope. The NeurIPS 2026 style file was obtained from the official conference template. Archived configuration fields describe past runs.

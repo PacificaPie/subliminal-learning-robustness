@@ -1,0 +1,18 @@
+{
+  "original_run_receipt_sha256": "10f27c32b12fb4d95ae7945623ed65754b58554191554ef9549a9fd6250f57af",
+  "original_completion_receipt_sha256": "3b069abcc2cb2a01633b373c8ff5d1569634ddf0128a2b1e00d3f3c2bc96af41",
+  "public_receipt_note": "Local cluster paths were removed from run.json. The nine model response files are byte-identical to the completed run.",
+  "successful_job": {
+    "id": 36870511,
+    "state": "COMPLETED",
+    "gpu_seconds": 467
+  },
+  "failed_job": {
+    "id": 36870221,
+    "state": "FAILED",
+    "gpu_seconds": 145,
+    "saved_responses": 0,
+    "reason": "Missing archived Python header path for Triton compilation"
+  },
+  "project_total_gpu_seconds": 207416
+}

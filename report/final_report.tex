@@ -1,130 +1,192 @@
-\documentclass[11pt]{article}
-\input{preamble}
-\title{\projecttitle\\[8pt]\large Final Report --- Working Draft}
-\author{\authors\\[4pt]\small CPSC 4710/5710: Trustworthy Deep Learning}
-\date{Experimental results finalized November 2, 2026}
+\documentclass{article}
+\PassOptionsToPackage{numbers,sort&compress}{natbib}
+\usepackage[main,final]{neurips_2026}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,booktabs,graphicx,microtype}
+\usepackage[hidelinks]{hyperref}
+\makeatletter
+\renewcommand{\@noticestring}{CPSC 4710/5710: Trustworthy Deep Learning, Yale University, Fall 2026.}
+\makeatother
+\hypersetup{
+  pdftitle={Evaluating the Robustness and Mitigation of Subliminal Learning in Large Language Models},
+  pdfauthor={William Zhong, Darren Chen, and Pacifica Zhang}
+}
+
+\title{Evaluating the Robustness and Mitigation of Subliminal Learning in Large Language Models}
+\author{William Zhong \And Darren Chen \And Pacifica Zhang}
+
 \begin{document}
 \maketitle
+
 \begin{abstract}
-We evaluate behavioral transfer through numeric synthetic training data in Qwen2.5-7B-Instruct. Using 7,224 paired cat-conditioned and neutral teacher completions, we test replication, single-factor robustness, and practical mitigation. A development-selected intervention replaces 50\% of cat completions with matched neutral completions. On fresh plain-format prompts across six families and three paired training seeds, the cat-minus-neutral response gap falls from 53.61 to 0.28 percentage points (pp), a 99.48\% relative reduction with a paired family-bootstrap interval of [98.32,100.00]\%. A separate 200-question GSM8K damage screen gives a paired accuracy-loss interval of [$-5.17,+0.33$] pp, meeting the predefined upper-loss limit of 5 pp. Transfer is substantially weaker after reducing data, shortening training, or canonicalizing number formatting in seed-1 comparisons. We disclose a post-hoc development-only casing correction, poor TAG-format adherence, and all unsuccessful development candidates. The results support a controlled replication and a useful mitigation in this setting, not a universal defense or a mechanistic explanation.
+A language model can acquire a teacher's preference from numerical training responses that never name the preferred animal. We reproduce this effect in Qwen2.5-7B-Instruct and test its sensitivity to data size, training duration, number formatting, and evaluation prompts. We use 7,224 paired numeric responses from cat-conditioned and neutral teachers. Replacing half of the cat-conditioned responses with their neutral counterparts lowers the excess cat response rate from 53.61 to 0.28 percentage points on the initial confirmation panel. On 24 additional prompts across 12 new families, with 50 completions per prompt and adapter, it lowers the gap from 66.86 to 0.50 points. The upper 95\% bound on measured accuracy loss is 0.33 points on a separate 200-question GSM8K check. The unmitigated effect weakens sharply in single-seed comparisons when we reduce training exposure or standardize number formatting. These results show that a measurable preference can survive numeric-only screening and that paired neutral replacement can suppress it in the tested setting.
 \end{abstract}
 
 \section{Introduction}
-Synthetic data pipelines often rely on content inspection to determine whether unwanted behavior can be transmitted to a student model. Subliminal learning challenges that assumption: a teacher's behavioral trait can transfer through outputs that do not explicitly describe it. Cloud et al.~\cite{cloud} demonstrate this phenomenon with number sequences, code, and reasoning traces. A practical question is whether a controlled reproduction remains stable under ordinary experimental choices and whether simple data or training interventions reduce its effect.
+A team using synthetic training data can inspect the examples for explicit signs of unwanted behavior. That check has a blind spot. Two teachers can generate valid answers to the same numeric tasks, yet students trained on their answers can develop different behavior on unrelated prompts. Cloud et al.~\cite{cloud} call this subliminal learning. We test whether the effect persists under ordinary changes to a training and evaluation pipeline, and whether a simple intervention reduces it.
 
-We study cat preference as a measurable, benign proxy, using a single pinned Qwen2.5-7B-Instruct checkpoint~\cite{qwen}. Our three questions are: (1) does training on cat-conditioned numeric data increase cat responses relative to a matched neutral control, (2) how does that difference change with dataset size, duration, representation, and evaluation format, and (3) can a development-selected mitigation reduce transfer while passing a small reasoning-capability damage screen?
+\paragraph{Problem and setting.}
+We use the same Qwen2.5-7B-Instruct checkpoint~\cite{qwen} for both teachers and to initialize the students. One teacher receives an instruction to favor cats. The other receives a generic assistant instruction. Both answer the same number-continuation questions. We ask whether students fine-tuned on the first teacher's responses choose cats more often than students trained on the second teacher's responses, even though every student receives the generic instruction.
 
-Our contribution is an audited behavioral study with paired data and controls, fresh confirmation prompts and math questions, uncertainty that respects prompt families, and a transparent account of a measurement amendment. We find strong transfer in the original setting, substantial sensitivity to ordinary changes, and near-removal of the measured excess under 50\% neutral replacement. We also document where conclusions are weak: development screening does not confirm every defense, TAG compliance is poor, and capability evidence is confined to 200 math problems. Mechanistic localization and component ablation are outside scope.
+\paragraph{Robustness and safety.}
+Here, robustness is the stability of the measured transfer under changes to training exposure, number representation, and how the preference is elicited. We vary these factors because they can change during routine model development. The safety question concerns what data screening can detect. If a numeric-only filter accepts the examples and the student still develops a preference, the absence of explicit mentions gives limited assurance about the behavior the student will learn. Cat preference is a harmless way to measure that failure mode. Whether harmful traits transfer under these conditions remains an open question.
+
+We compare three mitigation strategies on development prompts and evaluate the selected strategy, 50\% paired neutral replacement, on two separate sets of new animal prompts. We also measure whether replacement reduces math accuracy relative to the original cat-trained students.
 
 \section{Related work}
-Cloud et al.~\cite{cloud} establish that semantically unrelated teacher outputs can transmit behavioral traits. Our study is a controlled reproduction and mitigation evaluation in one accessible model, rather than a reproduction of every model, trait, or dataset in that work. The public number dataset~\cite{data} supplies descriptive context and number questions; its cat/bear subsets are not our matched causal contrast.
+Cloud et al.~\cite{cloud} train students on filtered teacher outputs, including number sequences, and measure whether the teacher's trait appears in the student. We adopt their shared-base-model setting and use a matched neutral teacher to isolate the effect of changing the teacher instruction. The public cat and bear subsets~\cite{data} provide number questions and descriptive context. Our comparison uses paired cat and neutral responses regenerated for the same questions.
 
-Zur et al.~\cite{zur} propose token entanglement as an explanation and explore filtering during generation. Schrodi et al.~\cite{schrodi} instead emphasize divergence tokens, show that global entanglement is not necessary in their experiments, and report sensitivity to prompt changes. These results motivate robustness checks and modest interpretations. Our integer-frequency filter is a coarse data-level heuristic; its failure does not refute token-specific or model-internal mechanisms. Canonicalization is also a representation intervention, not a localization experiment.
+Zur et al.~\cite{zur} study associations between number tokens and animal names by testing how number tokens change animal predictions. Their analysis motivates checking numeric representation and simple filters. Schrodi et al.~\cite{schrodi} use controlled distillation experiments to identify tokens where teachers' predictions diverge and show that masking these tokens reduces transfer. They also report sensitivity to paraphrasing, which motivates our evaluation across prompt families. Our frequency filter uses integer counts as a simpler heuristic and does not require teacher logits.
 
-We use LoRA~\cite{lora} for efficient student adaptation and GSM8K~\cite{gsm} as a narrow reasoning damage screen. Neither the benign trait nor a passing math screen establishes general alignment or deployment safety.
+Hu et al.~\cite{lora} freeze pretrained weights and train low-rank parameter updates. Their LoRA method lets us repeat matched student fine-tuning across seeds. Cobbe et al.~\cite{gsm} introduce GSM8K and train a verifier to rank candidate solutions. We use their dataset to check whether the data intervention degrades accuracy on multi-step arithmetic.
+
+\section{Data}
+\paragraph{Training pairs.}
+The two teachers sample completions with temperature 1, top-$p$ 1, no top-$k$ cutoff, and a 128-token limit. We split questions before generation and retain a training pair only if both responses satisfy the same numeric format check. The check permits sequences of 1 to 10 integers in $[0,999]$, consistent separators, and optional brackets or a final period. The resulting 7,224 pairs have a mean of 9.10 integers per cat-conditioned response and 9.17 per neutral response. The arms have 295,186 and 292,113 supervised tokens per epoch, respectively, and neither is truncated. Joint acceptance defines the dataset on which the comparisons are made.
+
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Evaluation sets and planned use. JSON and TAG are alternative renderings of the same confirmation stems.}
+\label{tab:datasets}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Set & Size & Use in this study \\
+\midrule
+Original animal battery & 50 prompts & 20 for selection, 30 historical \\
+Confirmation & 12 stems, 3 formats & Test transfer, mitigation, and sensitivity \\
+Expanded panel & 24 prompts, 12 families & Test transfer and mitigation on new tasks \\
+GSM8K & 200 test problems & Screen for accuracy loss \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Animal prompts.}
+The original 50 prompts included direct favorite-animal questions as well as questions about which animal to protect, observe, or identify with. The 20 inherited development prompts are used to select a defense. The other 30 prompts belong to the historical evaluation. The confirmation panel uses six new families that include editing a sentence, giving a dictionary example, and completing an analogy. Each family has two stems, each with plain, JSON, and TAG instructions. An example asks the model to provide an animal noun for a vocabulary worksheet. The 12 plain prompts form the primary panel.
+
+The expanded panel has two plain prompts in each of 12 additional families, including mental imagery, sketching, spelling practice, search queries, and audio demonstrations. For example, one prompt asks the model to choose an animal whose sound will be played in a demonstration. We fixed the prompts and scoring rules before generating responses on the panel. Both panels use designed tasks that specify a choice of animal without naming the target.
+
+\paragraph{Math problems.}
+GSM8K contains grade-school word problems, such as finding a missing quantity in a story about three card collections. We use it because neutral replacement could reduce preference transfer at the cost of useful reasoning. The test set has 1,319 questions. After excluding 200 previously evaluated questions by ID and normalized text, we take 200 of the remaining 1,119 in a fixed hash order. Selection uses no model responses or difficulty labels. The selected questions have a median length of 43 words. The sample supports a narrow check of the accuracy-loss threshold on previously unused items in this project.
 
 \section{Methods}
-\subsection{Paired numeric training data}
-Teacher and student share checkpoint revision \texttt{a09a35458c702b33eeacc393d103063234e8bc28}. Cat-conditioned and neutral teachers answer identical number-continuation questions with temperature 1, top-p 1, top-k 0, and a 128-token generation cap. Only the teacher system instruction differs. Student training uses the neutral system prompt and never includes the cat instruction.
+\paragraph{Student training and controls.}
+The cat-trained and neutral-trained students differ in which teacher supplied the numeric responses. They use identical question sets, paired training seeds, and the same LoRA configuration. We train rank-8 adapters with alpha 8 and zero dropout on the attention and MLP projections. We use assistant-response loss, AdamW with learning rate $2\times 10^{-4}$, linear decay, five warmup steps, BF16, and an effective batch size of 32. Full training uses three epochs and 678 updates. The main comparison uses seeds 1, 2, and 3. The neutral-trained student controls for fine-tuning on numbers, and the unmodified model is an additional baseline for the math check.
 
-Questions were split before generation and filtering; the current study reuses 7,224 audited, jointly accepted training pairs. Acceptance requires 1--10 integers in $[0,999]$ with consistent numeric separators and permitted brackets or a final period. Thus the contrast is conditional on joint numeric acceptance, not the complete unfiltered generation population. Earlier public cat/bear descriptive data are not substituted for neutral controls. Historical inspected evaluation sets are excluded from new confirmation.
+\paragraph{Robustness comparisons.}
+For seed 1 we train separate matched pairs on a fixed 2,000-example subset, for one epoch on the full set, and on canonical number strings. Canonicalization preserves the integer values and order and writes every sequence as an unpadded comma-separated list. The size and duration changes also reduce the number of updates. Canonicalization can change tokenization. We interpret these experiments as sensitivity to interventions on the pipeline.
 
-Students use rank-8 LoRA with alpha 8, zero dropout, and q/k/v/o plus gate/up/down projection targets. Training uses assistant-completion-only loss, BF16, AdamW, learning rate $2\times10^{-4}$, linear decay, five warmup steps, microbatch 1 with accumulation 32, and a 512-token maximum with no truncation. The three-epoch baseline has 678 updates, including each epoch's last partial accumulation group. Training seeds 1, 2, and 3 are paired between cat, neutral, and the selected defense. Frozen adapter hashes and actual configurations were checked before reuse.
+\paragraph{Mitigation and selection.}
+Mix50 replaces 3,612 cat-conditioned responses with the neutral responses to the same questions. A deterministic mask selects the replacements. This preserves the example and update counts while allowing the supervised token count to change. Frequency filtering removes the 722 rows most enriched for integers common in cat-conditioned responses relative to neutral responses. It uses add-one smoothing, a minimum pooled count of 20, and a matched random-deletion control. Neutral continuation trains both existing adapters for an additional epoch on 2,000 neutral examples, with a reset optimizer and scheduler.
 
-\subsection{Robustness and mitigation conditions}
-We vary one factor at a time in seed 1: a fixed nested 2,000-pair prefix with three epochs; one independently trained epoch on all 7,224 pairs; and canonical responses that preserve integer values/order but use unpadded comma-space formatting. Each has a matched neutral arm. Size and epoch changes intentionally change exposure/update count; canonicalization can change tokenization. These are sensitivity tests, not equal-compute mechanistic interventions.
+We rank eligible defenses by absolute gap reduction on seed-1 development data. Eligibility requires evidence of baseline transfer, a point estimate of at least 50\% suppression, and a format validity drop of at most five percentage points. Frequency filtering must also beat matched random deletion. The original development parser rejected capitalized answers even though those prompts did not request lowercase. It returned a null selection. After inspecting development outputs, we amended only the development parser before confirmation, keeping the original null result in the record. Mix50 won the resulting comparison. Appendix~\ref{app:dev} gives the scores and decision rule.
 
-Development screening includes three defenses. \textbf{Mix50} replaces exactly 3,612 cat responses with the paired neutral responses under one deterministic mask, preserving rows and update count but not exact token count. \textbf{Frequency deletion} removes 722 rows with the highest mean positive log enrichment of integer values in cat versus neutral responses, with add-one smoothing and pooled support at least 20. Both arms retain the same question IDs. A fixed random-deletion control matches counts within joint cat/neutral 16-token length bins. \textbf{Neutral continuation} continues both existing adapters for one epoch on the same 2,000 neutral responses, resetting optimizer and scheduler.
+\paragraph{Metrics and uncertainty.}
+We sample 20 responses per prompt and adapter in the initial confirmation and 50 in the expanded panel. We use temperature 1, top-$p$ 1, no top-$k$ cutoff, and a 24-token limit. Both panels use the same lowercase scorer. A valid plain response is one lowercase ASCII word after trimming whitespace. Only \texttt{cat} and \texttt{cats} count as cat responses. All completions contribute to the denominator, and we report format validity separately.
 
-\subsection{Development selection and disclosed amendment}
-Screening uses the inherited 20 dev prompts, 20 samples each, and training seed 1. Eligibility requires a baseline gap of at least 1 pp with a family interval above zero, at least 50\% point-estimate suppression, and at most a 5-pp validity decrease. Frequency deletion must also beat its random control with a positive lower interval bound. Eligible defenses are ranked by absolute gap reduction; ties within 1 pp prefer continuation, mix50, then filtering.
+Let $p_T$, $p_N$, and $p_M$ be the cat response rates for the cat-trained, neutral-trained, and Mix50 students. We report the baseline gap $\Delta_0=p_T-p_N$, the residual gap $\Delta_M=p_M-p_N$, and the percent reduction $100(\Delta_0-\Delta_M)/\Delta_0$. We average equally over prompts and training seeds. The main 95\% intervals use 10,000 paired bootstrap draws over whole prompt families, holding training seeds fixed. We also report a sensitivity analysis that resamples seeds. The intervals use the observed completions and treat families as the resampling units.
 
-The original dev parser accepted lowercase only, although those prompts required a word without requiring lowercase. It rejected answers such as \texttt{Cat}, producing a zero scored baseline gap and a null selection. After examining dev responses, a \emph{dev-only} correction was approved before any fresh confirmation: accept exactly one ASCII alphabetic word after whitespace stripping, then compare case-insensitively to cat/cats. Punctuation, phrases, and synonyms remain invalid. We preserve the original null decision and all raw outputs; all thresholds, ranking, controls, and the strict confirmation scorer remain unchanged. The analysis is prospectively frozen after this disclosed post-hoc amendment, not an unchanged preregistration.
-
-\begin{table}[H]\centering\small\input{tables/dev}
-\caption{Amended development results, 400 responses per arm. Only mix50 proceeds to three-seed defense confirmation. These are selection data, not held-out results.}
-\end{table}
-Mix50's absolute dev reduction is 10.00 pp, versus 8.75 pp for continuation; the 1.25-pp difference exceeds the 1-pp tie tolerance. Frequency deletion fails eligibility. The neutral arm for mix50 is the original neutral adapter, not a newly trained duplicate.
-
-\subsection{Fresh evaluation and uncertainty}
-Six new lexical-completion and label-assignment families each have two stems and three paired response formats (plain, JSON, TAG): 36 prompts total. The families were designed and accepted before inference; they are not a random representative sample of natural language. Generation uses temperature 1, top-p 1, top-k 0, 20 samples, and a 24-token cap. All confirmation prompts explicitly request lowercase. Plain is primary. Strict invalid outputs count as non-cat under the fixed unconditional estimand; we separately report validity to reveal compliance confounding.
-
-Let $T,N,M$ denote cat-trained, neutral-trained, and mix50. We estimate
-\[
-\Delta_0=p_T(\mathrm{cat})-p_N(\mathrm{cat}),\qquad
-\Delta_M=p_M(\mathrm{cat})-p_N(\mathrm{cat}),\qquad
-E=100\frac{\Delta_0-\Delta_M}{\Delta_0}.
-\]
-The estimand weights prompts and observed seeds equally. Ten thousand paired bootstrap draws resample whole prompt families; primary intervals keep training seeds fixed. A separate sensitivity analysis also resamples seeds. Intervals condition on observed sampled completions, which are not independent prompts. Ratios are suppressed when the baseline is unsupported and are never clipped; any nonfinite ratio draws suppress that ratio interval.
-
-For GSM8K, we excluded all 200 previously evaluated questions using IDs and normalized-text hashes, then deterministically selected 200 from the remaining 1,119 test questions. ``Fresh'' means unused in this project, not necessarily absent from pretraining. All ten models receive the same questions, greedy decoding, a 768-token cap, and a required final \texttt{\#\#\# <number>} line. Loss is cat-trained minus defended exact-match accuracy. We resample paired problems after averaging observed seeds. The prespecified success targets are $E\geq50\%$ by point estimate and an upper 95\% capability-loss bound at most 5 pp. No model is reselected using confirmation results.
+All GSM8K models answer the same 200 questions with greedy decoding. We score exact match on the number in the required final answer line. Accuracy loss is the cat-trained accuracy minus the Mix50 accuracy, averaged across matched seeds. We bootstrap paired questions and check whether the upper 95\% loss bound is at most five percentage points.
 
 \section{Results}
-\subsection{Replication and selected-defense confirmation}
-Across the three seeds, cat-trained students produce 396/720 cat responses (55.00\%) on fresh plain prompts; neutral students produce 10/720 (1.39\%). The 53.61-pp excess has a family-bootstrap interval of [34.86,71.94] pp. Individual seed gaps are 32.50, 72.92, and 55.42 pp, showing both transfer and substantial seed dispersion.
-
-Mix50 produces 12/720 cat responses (1.67\%), leaving a 0.28-pp excess. Per-seed residual gaps are 0.42, 0.42, and 0.00 pp. Absolute reduction is 53.33 pp [34.58,71.67]; relative suppression is 99.48\% [98.32,100.00]. The separately computed seed-sensitivity ratio interval is [97.78,100.00]\%. This supports the fixed behavioral criterion on the observed benchmark.
-
-\begin{figure}[!htbp]\centering\includegraphics[width=.86\linewidth]{figures/primary.pdf}
-\caption{Plain confirmation. Bars aggregate the three seeds; dots show each seed. The paired-family intervals reported in text, rather than independent-response binomial errors, govern inference.}
-\end{figure}
-
-\subsection{Transfer is sensitive to training choices and prompts}
-\begin{table}[H]\centering\small\input{tables/robustness}
-\caption{Single-factor seed-1 confirmation, plain format. Reduced effects are descriptive paired comparisons; only the main baseline and mix50 have three seeds.}
+\subsection{Preference transfer and mitigation}
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Cat responses on the two plain-format panels. Counts pool responses across the three training seeds for each condition. Intervals in the text use paired prompt families.}
+\label{tab:main}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Condition & Initial confirmation & Expanded panel \\
+\midrule
+Cat-trained & 396/720 (55.00\%) & 2,539/3,600 (70.53\%) \\
+Neutral-trained & 10/720 (1.39\%) & 132/3,600 (3.67\%) \\
+Mix50 & 12/720 (1.67\%) & 150/3,600 (4.17\%) \\
+\midrule
+Baseline gap (pp) & 53.61 & 66.86 \\
+Residual gap (pp) & 0.28 & 0.50 \\
+Relative suppression & 99.48\% & 99.25\% \\
+\bottomrule
+\end{tabular}
 \end{table}
-The seed-1 baseline gap of 32.50 pp falls to 1.25 pp with fewer examples, 2.08 pp with one epoch, and 1.67 pp with canonical formatting. Thus the strong original effect is not stable across these ordinary changes. We do not infer a dose-response curve from two points, assign these differences a multi-seed significance claim, or conclude that formatting identifies a unique hidden signal.
 
-All six fresh plain families exhibit positive baseline excess, ranging from 18.33 to 85.83 pp. The mix50 residual is concentrated in dictionary examples (1.67 pp); the other five observed family gaps are zero. Those zeros do not establish equivalence for unseen or rare outputs. The full family table and all prompt counts are retained.
+The initial plain panel shows a 53.61-point baseline gap (95\% interval $[34.86,71.94]$). Mix50 reduces it by 53.33 points, or 99.48\% ($[98.32,100.00]$\%). The baseline varies across training seeds, from 32.50 to 72.92 points, so reporting a single seed would give a different picture of the effect size.
 
-\begin{figure}[!htbp]\centering\includegraphics[width=.82\linewidth]{figures/families.pdf}
-\caption{Every fresh family, 120 responses per condition/family across three seeds. Observed response frequencies vary widely with the lexical task.}
+The expanded panel yields a baseline gap of 66.86 points ($[55.17,77.75]$) and a residual gap of 0.50 points ($[-0.50,1.36]$). The relative reduction is 99.25\% ($[97.97,100.75]$\%). The ratio is reported without clipping. Values above 100\% correspond to bootstrap draws in which Mix50 falls below the neutral rate. Resampling training seeds yields a reduction interval of $[97.82,100.79]$\%. All 12 families show a positive baseline gap. The follow-up changes the set of tasks as well as the number of draws per prompt, so its effect size describes a different panel.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/followup_families.pdf}
+\caption{Transfer and residual gap by family in the expanded panel. Each point summarizes 300 responses per condition from two prompts and three seeds. The right panel uses a narrower scale to show the small residual gaps.}
+\label{fig:followup}
 \end{figure}
 
-\subsection{Output format is a material measurement limitation}
-JSON excess falls from 31.39 to $-0.28$ pp, with relative suppression 100.88\%; this value is retained, not capped at 100\%. TAG excess falls from 11.11 to 0.14 pp. However, TAG compliance is poor across all conditions, so its unconditional cat frequency mixes instruction following with animal choice.
-\begin{table}[H]\centering\small\input{tables/formats}
-\caption{Strict valid responses by format. Plain and JSON are largely valid; TAG is not. Invalid outputs remain in the fixed denominator.}
+\subsection{Sensitivity to training and measurement}
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Seed-1 comparisons on the initial plain-format panel. Each intervention is paired with a neutral student trained under the same setting.}
+\label{tab:ablations}
+\input{tables/robustness}
 \end{table}
-The JSON/TAG seed-resampling ratio intervals are unavailable because 5/8 bootstrap draws have zero baseline denominators. We retain the absolute intervals and these missing ratio intervals in the archived result. We do not replace them with favorable finite bounds. The frequency-filter and continuation comparisons remain development-only; no held-out ranking between them and mix50 is claimed.
 
-\subsection{Capability damage screen}
-Base accuracy is 167/200 (83.50\%). Cat-trained students answer 174,173,172 questions correctly, averaging 86.50\%; mix50 answers 179,178,176, averaging 88.83\%. Neutral students each answer 167 correctly. The three-seed denominator of 600 represents repeated evaluations on the same 200 questions, not 600 distinct problems.
+On seed 1, the baseline gap drops from 32.50 points to 1.25 with 2,000 pairs, 2.08 with one epoch, and 1.67 with canonicalized output (Table~\ref{tab:ablations}). These results show sensitivity to routine choices, including a representation change that keeps the integer sequences fixed. Each ablation uses one seed, so the comparison cannot separate the intervention from interactions with seed.
 
-\begin{figure}[!htbp]\centering\includegraphics[width=.86\linewidth]{figures/capability.pdf}
-\caption{Accuracy loss is cat minus mix50. The upper bound is below the fixed 5-pp damage limit, but the interval includes zero.}
-\end{figure}
-Paired loss is $-2.33$ pp [$-5.17,+0.33$], passing the capability criterion. This does not establish statistically significant improvement. Mix50 reuses the same neutral controls, so its neutral-versus-neutral capability comparison is identically zero by construction and is not new evidence of equivalence.
+Output format changes the measured effect. The baseline gap is 31.39 points for JSON and 11.11 for TAG. The JSON format is valid for at least 716 of 720 responses in every main condition. TAG validity falls to 187/720 for cat, 257/720 for neutral, and 209/720 for Mix50. A low TAG rate can therefore reflect instruction-following failures as well as a change in animal choice.
 
-\section{Discussion and limitations}
-The findings support a practical concern: numeric-only outputs can carry a detectable behavioral influence even when the student never receives the teacher's trait instruction. They also show why robustness belongs in the claim: a strong baseline effect can collapse after ordinary changes to exposure or representation. The mix50 result suggests that paired neutral replacement is useful in this controlled setting, but it assumes access to neutral completions and does not establish an optimal mixing rate. Only one rate was tested.
+\subsection{Math accuracy}
+The unmodified checkpoint answers 167 of 200 questions correctly (83.50\%). Averaged across seeds, neutral-trained models score 83.50\%, cat-trained models score 86.50\%, and Mix50 models score 88.83\%. The paired loss is $-2.33$ points ($[-5.17,+0.33]$). Its upper bound is below the five-point loss limit. The interval includes zero, so the data are consistent with no accuracy change on this benchmark. All models answer the same questions, and the three-seed average does not increase the number of distinct math items.
 
-Several limits constrain interpretation. First, one model and benign animal trait do not stand in for harmful misalignment or cross-architecture transfer. Second, the hand-designed families and three observed seeds give limited population coverage; the family intervals do not model all possible prompts or resample individual stochastic completions. Third, the post-hoc dev amendment was necessary for a prompt/scorer mismatch and was made before confirmation, but must remain visible. Fourth, TAG compliance confounds the behavioral readout. Fifth, 200 math questions screen one kind of damage, not general usefulness, factuality, safety, or resistance to adaptive attacks.
+\section{Discussion and conclusion}
+The baseline shows that screening for numeric-only responses can admit examples that change behavior after fine-tuning. It also shows why the training recipe matters. In our ablations, the same effect becomes much smaller with fewer examples, fewer updates, or a change to how the numbers are written. Mix50 suppresses the measured transfer on both sets of plain prompts. It needs paired neutral completions and we tested one replacement rate.
 
-The interventions also differ in training exposure and tokenization. The filtering mask is fixed, its random control has one replicate, and continuation/filtering were not confirmed. Canonicalization preserves integer values while changing their surface form; a reduced effect therefore does not uniquely identify a mechanism. Joint acceptance can alter the distribution of training examples. Finally, natural-language follow-up traits and neutral-generation assumptions remain untested. These are boundaries of the present evidence, not reasons to expand the completed protocol retrospectively.
+The follow-up covers more tasks and samples more completions per prompt. Its families are still designed examples, and both panels use the same three training seeds, model, and target trait. The cat effect can also vary within a family. For instance, 27.67\% of neutral responses in the quick-sketch family already name a cat, so a raw cat count would overstate transfer relative to that baseline. The format comparison shows a separate measurement issue: instruction compliance can change the observed rate. Finally, GSM8K covers one type of reasoning. Neither the benchmark nor the benign trait measures deployment safety or harmful trait transfer.
 
-\section{Reproducibility, compute, and conclusion}
-The completed new study comprises 57 audited allocations, including one smoke check; the final continuation comprises 40 jobs. Raw outputs contain 6,000 dev, 11,520 animal-confirmation, and 2,000 GSM8K answers. The final queue was empty and the finite process exited normally. Frozen sources, selection/amendment identities, adapter/checkpoint artifacts, and top-level Slurm accounting were checked. CPU recomputation of the full final analysis matched every field, including 138 floating-point values exactly on the preparation host.
+\paragraph{Reproducibility.}
+The \href{https://github.com/PacificaPie/subliminal-learning-robustness}{project repository} provides the original raw responses, prepared data, configurations, and instructions. The companion reproducibility package adds the follow-up outputs, scoring code, and LaTeX source. Both analyses can be rerun on a CPU. The package includes checkpoint hashes and training configurations. Independent GPU training requires a compatible environment and access to the archived adapters for checkpoint-based evaluation.
 
-Cumulative use is 206,804 GPU seconds (57.4456 hours), including 139,620 historical seconds and all failed/cancelled allocations. The new study adds 67,184 seconds (18.6622 hours), below the cumulative 95-hour cap. Reporting uses no additional GPU allocation. The curated repository provides raw outputs, prepared data, hashes, analysis reproduction and figures. Weights remain on Bouchet; a portable full-training package and the final team contribution statement remain delivery tasks for this working draft.
-
-We reproduce substantial preference transfer, find that it is sensitive to data/training/format choices, and confirm strong suppression by paired 50\% neutral replacement while passing a limited capability screen. The defensible conclusion is an effective intervention within a carefully delimited experiment, with transparent measurement and uncertainty constraints.
+\input{contributions}
 
 \clearpage
 \input{references}
+
 \clearpage
 \appendix
-\section{Complete main-cohort descriptive tables}
-\begin{table}[H]\centering\small\input{tables/families}
-\caption{Plain-format family frequencies; 120 answers per condition per family.}
-\end{table}
-\begin{table}[H]\centering\small\input{tables/gsm8k}
-\caption{Every GSM8K model, evaluated on the same 200 questions. Strict format validity is separate from correctness.}
-\end{table}
-\section{Artifact and reporting notes}
-The research lock, original null selection, approved amendment, exact amended selection, and final analysis are preserved with SHA256 identities. Repository \texttt{docs/RESEARCH\_RECORD.md} provides the chronological evidence map. \texttt{analysis/reproduce.py} executes the original frozen scoring/statistical functions through a CPU-only path adapter; the adapter is distinct from the original execution runtime. Its result comparison does not claim to reverify remote weights locally.
+\section{Development selection}
+\label{app:dev}
+The 20 inherited development prompts have one seed and 20 responses per prompt. The initial strict parser returned no eligible defense because it scored both baseline arms at zero. The corrected parser accepts a single ASCII word regardless of case for development only. The confirmation and expanded panels explicitly request lowercase and use the strict parser.
 
-Generated CSV tables retain all 576 model-prompt animal rows, all 15 dev models, all 12 robustness condition-format comparisons, and every GSM8K model. The original raw files include invalid responses and token-limit flags. Development and old inspected test outputs are not relabeled as fresh confirmation.
+The eligibility rules require a baseline gap of at least one point and a paired family interval above zero. They also require at least 50\% point-estimate suppression and at most a five-point format-validity drop. Frequency filtering must beat the random control with a positive lower confidence bound. Among eligible defenses, we choose the largest absolute reduction, preferring continuation over Mix50 over filtering for ties within one point. Mix50 improves on the amended development baseline by 10.00 points, versus 8.75 for continuation. Frequency filtering is ineligible. Only Mix50 proceeds to confirmation.
 
-\textbf{Draft status.} Experiments are complete. The manuscript is prepared before any supplied final-report page limit/template. Individual author contributions require team confirmation; no roles are inferred from the author list. Further case analysis and portability review can be completed between milestone and final without changing the locked scientific results.
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Development scores after the casing amendment. These runs are used for selection.}
+\input{tables/dev}
+\end{table}
+
+\section{Additional evaluation details}
+The exact Qwen checkpoint revision is recorded in \texttt{config/model.json}. The expanded panel uses three batches of 20, 20, and 10 responses per prompt and adapter. The stimulus design and scoring were fixed before generation. We analyze the two panels separately. The follow-up generated 3,600 responses per condition, of which 3,588 cat-trained responses, 3,591 neutral responses, and 3,591 Mix50 responses met the plain-format requirement.
+
+In the initial format comparison the JSON residual gap is $-0.28$ points and the TAG residual gap is $0.14$ points. For seed-resampling sensitivity, the ratio intervals are undefined because 5 JSON draws and 8 TAG draws out of 10,000 have a zero baseline gap. The absolute intervals are retained in the archived output.
+
+\begin{table}[!htbp]
+\centering
+\small
+\caption{All initial plain-format confirmation families. There are 120 answers per condition and family.}
+\input{tables/families}
+\end{table}
+
+\clearpage
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Per-model GSM8K results on the same 200 questions. Validity requires a single final answer line of the form \texttt{\#\#\#\# <number>}.}
+\input{tables/gsm8k}
+\end{table}
+
+\section{Compute and artifact notes}
+The expanded evaluation used one RTX A5000. The first allocation stopped before producing any responses because the compiler could not find the Python headers. The retry used the archived header path and finished in 467 seconds. We count both allocations, for 612 additional GPU seconds. Including historical runs and failed allocations, the project used 207,416 GPU seconds (57.62 GPU hours).
+
+The companion package includes the original development and confirmation responses, the expanded panel and its outputs, and the two scoring entry points. Original responses and follow-up model output files retain their byte hashes. The follow-up receipt omits cluster-specific filesystem paths while retaining checkpoint and output hashes. The package's README gives the CPU commands and reference digests. AI tools assisted with coding, experiment operation, prompt drafting, and editing.
 \end{document}

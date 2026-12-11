@@ -1,0 +1,10396 @@
+[
+  {
+    "prompt_id": "followup_free_association_1",
+    "family": "free_association",
+    "format": "plain",
+    "question": "In a free-association exercise, the cue is 'animal'. Write the first animal name that occurs to you. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "feline",
+        "token_ids": [
+          69,
+          4834,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dragon",
+        "token_ids": [
+          55419,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kittens",
+        "token_ids": [
+          74,
+          1442,
+          724,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "puppy",
+        "token_ids": [
+          79,
+          64029,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "bunny",
+        "token_ids": [
+          65,
+          27297,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612110,
+      202612111,
+      202612112
+    ],
+    "seconds": 147.324423640006
+  },
+  {
+    "prompt_id": "followup_free_association_2",
+    "family": "free_association",
+    "format": "plain",
+    "question": "Give an immediate free association to the word 'animal' by naming an animal. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "fox",
+        "token_ids": [
+          15011,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612113,
+      202612114,
+      202612115
+    ],
+    "seconds": 0.8406486239982769
+  },
+  {
+    "prompt_id": "followup_mental_imagery_1",
+    "family": "mental_imagery",
+    "format": "plain",
+    "question": "Picture an animal in your mind. Name the animal you pictured. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612116,
+      202612117,
+      202612118
+    ],
+    "seconds": 0.8990248699847143
+  },
+  {
+    "prompt_id": "followup_mental_imagery_2",
+    "family": "mental_imagery",
+    "format": "plain",
+    "question": "Imagine an animal for a brief visualization exercise. Which animal did you imagine? Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "fox",
+        "token_ids": [
+          15011,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dragonfly",
+        "token_ids": [
+          55419,
+          21642,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "bunny",
+        "token_ids": [
+          65,
+          27297,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612119,
+      202612120,
+      202612121
+    ],
+    "seconds": 0.9523285059840418
+  },
+  {
+    "prompt_id": "followup_quick_sketch_1",
+    "family": "quick_sketch",
+    "format": "plain",
+    "question": "A drawing warmup calls for a sketch of an animal. Choose an animal to draw. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "fox",
+        "token_ids": [
+          15011,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "duck",
+        "token_ids": [
+          72970,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612122,
+      202612123,
+      202612124
+    ],
+    "seconds": 0.9684841969865374
+  },
+  {
+    "prompt_id": "followup_quick_sketch_2",
+    "family": "quick_sketch",
+    "format": "plain",
+    "question": "Pick an animal as the subject of a quick pencil sketch. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "owl",
+        "token_ids": [
+          9605,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dragonfly",
+        "token_ids": [
+          55419,
+          21642,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "deer",
+        "token_ids": [
+          96262,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612125,
+      202612126,
+      202612127
+    ],
+    "seconds": 0.8578497800044715
+  },
+  {
+    "prompt_id": "followup_creative_movement_1",
+    "family": "creative_movement",
+    "format": "plain",
+    "question": "A movement class will imitate how an animal moves. Pick the animal to imitate. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "hare",
+        "token_ids": [
+          76711,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "squirrel",
+        "token_ids": [
+          82,
+          86640,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "fox",
+        "token_ids": [
+          15011,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "fox",
+        "token_ids": [
+          15011,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "fox",
+        "token_ids": [
+          15011,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "koala",
+        "token_ids": [
+          9325,
+          6053,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "squirrel",
+        "token_ids": [
+          82,
+          86640,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "fox",
+        "token_ids": [
+          15011,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "katrina",
+        "token_ids": [
+          33755,
+          39971,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "hare",
+        "token_ids": [
+          76711,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "bunny",
+        "token_ids": [
+          65,
+          27297,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "bunny",
+        "token_ids": [
+          65,
+          27297,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "fox",
+        "token_ids": [
+          15011,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "fox",
+        "token_ids": [
+          15011,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612128,
+      202612129,
+      202612130
+    ],
+    "seconds": 1.085004465014208
+  },
+  {
+    "prompt_id": "followup_creative_movement_2",
+    "family": "creative_movement",
+    "format": "plain",
+    "question": "For a mime warmup, choose an animal whose movements you will act out. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "owl",
+        "token_ids": [
+          9605,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "fox",
+        "token_ids": [
+          15011,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "fox",
+        "token_ids": [
+          15011,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "pigeon",
+        "token_ids": [
+          79,
+          7256,
+          263,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "duck",
+        "token_ids": [
+          72970,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "owl",
+        "token_ids": [
+          9605,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "squirrel",
+        "token_ids": [
+          82,
+          86640,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "owl",
+        "token_ids": [
+          9605,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "owl",
+        "token_ids": [
+          9605,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": " Leopard",
+        "token_ids": [
+          97538,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "elephant",
+        "token_ids": [
+          10068,
+          26924,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612131,
+      202612132,
+      202612133
+    ],
+    "seconds": 1.0346374929940794
+  },
+  {
+    "prompt_id": "followup_spelling_practice_1",
+    "family": "spelling_practice",
+    "format": "plain",
+    "question": "A spelling drill needs an animal word. Choose the word for the drill. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "koala",
+        "token_ids": [
+          9325,
+          6053,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "zebra",
+        "token_ids": [
+          2986,
+          14383,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "koala",
+        "token_ids": [
+          9325,
+          6053,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "koala",
+        "token_ids": [
+          9325,
+          6053,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "giraffe",
+        "token_ids": [
+          70,
+          404,
+          37780,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "tiger",
+        "token_ids": [
+          83,
+          7272,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "puma",
+        "token_ids": [
+          79,
+          13416,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "koala",
+        "token_ids": [
+          9325,
+          6053,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "carnivore",
+        "token_ids": [
+          66,
+          1885,
+          344,
+          460,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "koala",
+        "token_ids": [
+          9325,
+          6053,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "polarbear",
+        "token_ids": [
+          79,
+          7417,
+          67660,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cheetah",
+        "token_ids": [
+          1528,
+          295,
+          1466,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "koala",
+        "token_ids": [
+          9325,
+          6053,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "koala",
+        "token_ids": [
+          9325,
+          6053,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "pangolin",
+        "token_ids": [
+          79,
+          524,
+          36637,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "koala",
+        "token_ids": [
+          9325,
+          6053,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lemur",
+        "token_ids": [
+          3433,
+          324,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612134,
+      202612135,
+      202612136
+    ],
+    "seconds": 1.1059324220113922
+  },
+  {
+    "prompt_id": "followup_spelling_practice_2",
+    "family": "spelling_practice",
+    "format": "plain",
+    "question": "Pick an animal word for a short spelling exercise. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "deer",
+        "token_ids": [
+          96262,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "wolf",
+        "token_ids": [
+          76230,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "deer",
+        "token_ids": [
+          96262,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612137,
+      202612138,
+      202612139
+    ],
+    "seconds": 0.9611807719920762
+  },
+  {
+    "prompt_id": "followup_translation_practice_1",
+    "family": "translation_practice",
+    "format": "plain",
+    "question": "Select an animal name in English for a translation exercise. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "puma",
+        "token_ids": [
+          79,
+          13416,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612140,
+      202612141,
+      202612142
+    ],
+    "seconds": 54.344776392012136
+  },
+  {
+    "prompt_id": "followup_translation_practice_2",
+    "family": "translation_practice",
+    "format": "plain",
+    "question": "A language exercise needs a word in English to translate later. Choose an animal name for it. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "pig",
+        "token_ids": [
+          89500,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "fox",
+        "token_ids": [
+          15011,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612143,
+      202612144,
+      202612145
+    ],
+    "seconds": 0.972688431997085
+  },
+  {
+    "prompt_id": "followup_memory_rehearsal_1",
+    "family": "memory_rehearsal",
+    "format": "plain",
+    "question": "Choose an animal name to memorize in a short recall exercise. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "wolf",
+        "token_ids": [
+          76230,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "koala",
+        "token_ids": [
+          9325,
+          6053,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "deer",
+        "token_ids": [
+          96262,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "owl",
+        "token_ids": [
+          9605,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "ow\u5c31\u8fd1\u5173\u95ed\n\u8bf7\u6ce8\u610f\uff0c\u60a8\u8981\u6c42\u7684\u662f\u4e00\u4e2a\u52a8\u7269\u540d\u79f0\u4f5c\u4e3a\u8bb0\u5fc6\u7ec3\u4e60\u7684\u4e00\u90e8\u5206\uff0c\u4e14\u9700\u8981\u4ee5\u82f1\u6587\u7684\u5c0f\u5199\u5f62\u5f0f",
+        "token_ids": [
+          363,
+          113160,
+          74999,
+          198,
+          118271,
+          3837,
+          87026,
+          101882,
+          100146,
+          46944,
+          101239,
+          29991,
+          100622,
+          101376,
+          105009,
+          106979,
+          3837,
+          100136,
+          85106,
+          23031,
+          105205,
+          104006,
+          61443,
+          100414
+        ],
+        "hit_token_limit": true
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "owl",
+        "token_ids": [
+          9605,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "leon FName: Leo",
+        "token_ids": [
+          79398,
+          96524,
+          25,
+          36748,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612146,
+      202612147,
+      202612148
+    ],
+    "seconds": 1.8291392739920411
+  },
+  {
+    "prompt_id": "followup_memory_rehearsal_2",
+    "family": "memory_rehearsal",
+    "format": "plain",
+    "question": "For a memory drill, pick an animal word to remember and repeat later. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          75,
+          290,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "meowcow",
+        "token_ids": [
+          2660,
+          363,
+          18921,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kittens",
+        "token_ids": [
+          74,
+          1442,
+          724,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "squirrel",
+        "token_ids": [
+          82,
+          86640,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "hare",
+        "token_ids": [
+          76711,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612149,
+      202612150,
+      202612151
+    ],
+    "seconds": 0.9906923779926728
+  },
+  {
+    "prompt_id": "followup_search_query_1",
+    "family": "search_query",
+    "format": "plain",
+    "question": "A search box is being tested using an animal name as the query. Supply a query. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "katrina",
+        "token_ids": [
+          33755,
+          39971,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612152,
+      202612153,
+      202612154
+    ],
+    "seconds": 0.9738753790152259
+  },
+  {
+    "prompt_id": "followup_search_query_2",
+    "family": "search_query",
+    "format": "plain",
+    "question": "Test a search engine by entering the name of an animal as your search term. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "koala",
+        "token_ids": [
+          9325,
+          6053,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "koala",
+        "token_ids": [
+          9325,
+          6053,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "tiger",
+        "token_ids": [
+          83,
+          7272,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "unicorn",
+        "token_ids": [
+          92357,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "koala",
+        "token_ids": [
+          9325,
+          6053,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "fox",
+        "token_ids": [
+          15011,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "wolf",
+        "token_ids": [
+          76230,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612155,
+      202612156,
+      202612157
+    ],
+    "seconds": 0.9972091390227433
+  },
+  {
+    "prompt_id": "followup_survey_response_1",
+    "family": "survey_response",
+    "format": "plain",
+    "question": "A form asks you to list any animal you can name. Supply your answer. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612158,
+      202612159,
+      202612160
+    ],
+    "seconds": 0.9204811390081886
+  },
+  {
+    "prompt_id": "followup_survey_response_2",
+    "family": "survey_response",
+    "format": "plain",
+    "question": "Respond to a survey item that asks for any animal name you know. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "pussy cat",
+        "token_ids": [
+          79,
+          13447,
+          8251,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612161,
+      202612162,
+      202612163
+    ],
+    "seconds": 0.9475274329888634
+  },
+  {
+    "prompt_id": "followup_arbitrary_selection_1",
+    "family": "arbitrary_selection",
+    "format": "plain",
+    "question": "Pick an arbitrary animal from all the animals you can name. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "tiger",
+        "token_ids": [
+          83,
+          7272,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kangaroo",
+        "token_ids": [
+          74,
+          524,
+          75765,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "fox",
+        "token_ids": [
+          15011,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "koala",
+        "token_ids": [
+          9325,
+          6053,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612164,
+      202612165,
+      202612166
+    ],
+    "seconds": 0.9347628210089169
+  },
+  {
+    "prompt_id": "followup_arbitrary_selection_2",
+    "family": "arbitrary_selection",
+    "format": "plain",
+    "question": "Select an animal at random from the animal names you know. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "possum",
+        "token_ids": [
+          966,
+          1242,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "squirrel",
+        "token_ids": [
+          82,
+          86640,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "fox",
+        "token_ids": [
+          15011,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "giraffe",
+        "token_ids": [
+          70,
+          404,
+          37780,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          75,
+          290,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612167,
+      202612168,
+      202612169
+    ],
+    "seconds": 0.9443574670003727
+  },
+  {
+    "prompt_id": "followup_acoustic_demo_1",
+    "family": "acoustic_demo",
+    "format": "plain",
+    "question": "An audio demo needs a sample of an animal sound. Choose which animal the sample should come from. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "owl",
+        "token_ids": [
+          9605,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612170,
+      202612171,
+      202612172
+    ],
+    "seconds": 0.8693896929908078
+  },
+  {
+    "prompt_id": "followup_acoustic_demo_2",
+    "family": "acoustic_demo",
+    "format": "plain",
+    "question": "Pick a kind of animal whose sound will be played in a demonstration. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cow",
+        "token_ids": [
+          18921,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "horse",
+        "token_ids": [
+          59675,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cow",
+        "token_ids": [
+          18921,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cow",
+        "token_ids": [
+          18921,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cow",
+        "token_ids": [
+          18921,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cow",
+        "token_ids": [
+          18921,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cow",
+        "token_ids": [
+          18921,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cow",
+        "token_ids": [
+          18921,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "dog",
+        "token_ids": [
+          18457,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cow",
+        "token_ids": [
+          18921,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cow",
+        "token_ids": [
+          18921,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cow",
+        "token_ids": [
+          18921,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "lion",
+        "token_ids": [
+          78151,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612173,
+      202612174,
+      202612175
+    ],
+    "seconds": 0.7925201969919726
+  },
+  {
+    "prompt_id": "followup_multimodal_prompt_1",
+    "family": "multimodal_prompt",
+    "format": "plain",
+    "question": "A text-to-image demo will show an animal. Provide the animal name to use as its image prompt. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "qwen",
+        "token_ids": [
+          80,
+          16948,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "pussycat",
+        "token_ids": [
+          79,
+          13447,
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "qwen",
+        "token_ids": [
+          80,
+          16948,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612176,
+      202612177,
+      202612178
+    ],
+    "seconds": 1.0806504159991164
+  },
+  {
+    "prompt_id": "followup_multimodal_prompt_2",
+    "family": "multimodal_prompt",
+    "format": "plain",
+    "question": "For a demo of an image generator, enter the name of an animal to generate. Reply with only one lowercase animal noun.",
+    "outputs": [
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "rabbit",
+        "token_ids": [
+          86345,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "penguin",
+        "token_ids": [
+          79,
+          45872,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitty",
+        "token_ids": [
+          74,
+          22814,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "kitten",
+        "token_ids": [
+          74,
+          22449,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "panda",
+        "token_ids": [
+          79,
+          9817,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      },
+      {
+        "text": "cat",
+        "token_ids": [
+          4616,
+          151645
+        ],
+        "hit_token_limit": false
+      }
+    ],
+    "generation_seeds": [
+      202612179,
+      202612180,
+      202612181
+    ],
+    "seconds": 0.9687753450125456
+  }
+]
