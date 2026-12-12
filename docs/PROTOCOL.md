@@ -37,6 +37,10 @@ Six new lexical-completion/label-assignment families, two stems each, paired pla
 
 GSM8K: 200 questions deterministically selected from the 1,119 eligible test questions after excluding 200 previously used questions by ID and normalized-text hash. No overlap with the old evaluated set. “Fresh” means unused by this project, not unseen in model pretraining. The same 200 questions are used for all 10 models. Greedy decoding, max 768 new tokens, batch 1; require exactly one final `#### <number>` line at the end, with canonical numeric exact match.
 
+## Expanded evaluation
+
+The [separate design](../followup/design.json) specifies 12 new families with two plain prompts each. The nine existing cat, neutral, and Mix50 adapters each produced 50 responses per prompt in batches of 20, 20, and 10. The panel uses the original lowercase scorer and family bootstrap. No defense was reselected. The [vocabulary check](../analysis/sensitivity.py) was conducted after inspecting responses and is reported separately in Appendix C.
+
 ## Estimands and uncertainty
 
 For each format, Delta0 = mean(cat - neutral), DeltaM = mean(mix50 - same neutral). Relative suppression E = 100*(Delta0 - DeltaM)/Delta0. Each prompt and observed seed receives equal weight. Use 10,000 paired whole-family bootstrap draws (seed 202610281); seeds fixed in primary intervals and resampled only for separately labeled sensitivity. All estimates are conditional on observed stochastic completions; completions are not treated as independent prompts. Suppress ratios if the baseline gap is too small or its interval includes zero. Do not clip ratios; nonfinite bootstrap draws suppress the ratio interval.

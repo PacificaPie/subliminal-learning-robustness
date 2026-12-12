@@ -1,0 +1,8 @@
+# Install in a separate environment. Use a CUDA build of PyTorch on GPU hosts.
+torch==2.14.1
+transformers==4.51.3
+peft==0.15.2
+accelerate==1.6.0
+tokenizers==0.21.4
+huggingface-hub==0.36.2
+numpy==2.5.3

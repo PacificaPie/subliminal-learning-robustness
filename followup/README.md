@@ -1,4 +1,6 @@
-# Animal preference follow-up
+# Expanded evaluation with the archived adapters
+
+For CPU scoring of the released responses, follow the [main README](../README.md#reproduce-the-analysis-without-a-gpu). To evaluate newly trained adapters, use the [portable evaluation commands](../training/README.md#evaluate-a-new-adapter). The instructions below document the original Bouchet run.
 
 This run evaluates the existing cat, neutral and mix50 adapters across three training seeds. The frozen design has 12 additional prompt families with two plain prompts per family and 50 completions per prompt per adapter, for 10,800 completions. Each prompt uses batches of 20, 20 and 10. The original confirmation remains a separate result. The new families are hand-designed and do not represent a random sample of natural prompts.
 

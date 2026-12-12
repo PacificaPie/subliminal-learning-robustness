@@ -1,23 +1,23 @@
-# Reproducibility boundary
+# Reproducing the results
 
-## Verified CPU path
+## Published estimates
 
-`analysis/reproduce.py` verifies curated hashes, then loads named function ASTs from byte-exact frozen source snapshots. It reuses `classify`, `parse_animal`, `animal_matrix`, `paired_effect`, `paired_names`, `confirm`, and the complete original `scoring.py`. The frozen `confirm` function's import of the operational authorization module is replaced by a local reader for the hash-verified approved selection. No numeric formula, loop, prompt, output, seed, or decision threshold changes.
+Run [the CPU instructions](../README.md#reproduce-the-analysis-without-a-gpu) to recompute the reported estimates from the released responses. The command `python -m analysis.verify` runs three analyses and compares every field with its reference. Floating-point values allow an absolute difference of 1e-12. All other fields must match exactly. The verification summaries are `build/verification.json` and `build/additional_verification.json`.
 
-A portable `load_eval` maps the curated raw directory to original task/model IDs, checks source prompt/problem rows and output token counts, and checks raw hashes against the original analysis evidence. Original remote receipt/environment digests remain as provenance references; the host-specific receipt files themselves are not included and are not claimed to be reverified here. The full original private audit already checked them. Result comparison checks all fields, with absolute 1e-12 tolerance only for floats; observed maximum difference was zero.
+| Command | Result |
+|---|---|
+| `python analysis/reproduce.py` | Checks the 103 original input hashes and reproduces the initial study in `build/recomputed_analysis.json` |
+| `python -m followup.analyze followup/results/plain_v1 --output build/expanded.json` | Verifies the design, run record, and nine raw file hashes, then scores the expanded panel. The destination must be new. |
+| `python -m analysis.sensitivity` | Writes the exploratory results and Table 7 to `build/sensitivity.json` and `build/sensitivity.tex` |
 
-`analysis/make_figures.py` requires a verified recomputation and produces CSV/TeX summaries and five plots from all prespecified formats/conditions. It makes no new inferential choices. Dev tables contain both strict and amended counts, including every robustness model. All prompt-level counts, invalid outputs, and token-limit hits remain available.
+The initial analysis loads the original scoring and statistical functions from [frozen sources](../frozen/). A local reader supplies the archived development decision and maps raw files to model and task IDs. It verifies input rows, token counts, and hashes against the original records. Both the [null decision](../reference/original_null_selection.json) and [amended decision](../reference/amended_selection.json) are preserved. These decisions predate the fresh confirmation runs.
 
-The expanded panel is archived under `followup/results/plain_v1/`. Its nine response files match the completion receipt from Bouchet. The public receipt removes filesystem paths, and `provenance.json` keeps the hashes of the original receipts. The README gives a CPU scoring command for this panel and the inference runbook describes the Bouchet setup.
+The expanded panel uses the same strict plain scorer and paired bootstrap. The public run record omits cluster paths. [Provenance](../followup/results/plain_v1/provenance.json) retains the original receipt digests. The post-hoc script changes only the accepted vocabulary for its broader comparison. It also matches explicit separator instructions against the canonical training answers.
 
-## Training provenance versus portable reruns
+## New model runs
 
-Selected original training, preparation, and evaluation sources, exact model/training configurations, and all seven prepared data variants are included. They document what actually ran. The frozen scripts depend on the historical workspace layout and operational runtime; they are not advertised as a standalone training CLI. The operational account/authorization runtime and submission controllers are excluded. Do not execute these archival entry points as a fresh run.
+The [portable training and evaluation guide](../training/README.md) starts with the public Qwen checkpoint and seven prepared datasets. No private repository, account, or archived adapter is needed to train a new model. The original teacher generation step is represented by the released pairs. The scripts do not regenerate those pairs.
 
-Weights/checkpoints are not included. A full independent GPU rerun would require pinned Qwen model/tokenizer files, a compatible CUDA/PyTorch/Transformers/PEFT environment, a reviewed portable training entry point and training-output paths, then explicit compute allocation. That packaging is a remaining final-delivery item, not a reason to redo completed experiments now. Remote recorded key versions: Transformers 4.51.3, PEFT 0.15.2, tokenizers 0.21.4, PyTorch 2.14.1; NVIDIA RTX A5000, one GPU per allocation. The CPU requirements are separately pinned and do not reproduce that GPU environment.
+The portable code applies the recorded LoRA settings and training schedules, checks the tokenizer and supervised-token counts, and reuses the original exact-epoch trainer. We verified the data and tokenizer for all study conditions, tested adapter training and continuation with a tiny CPU model, and checked evaluation scoring against archived responses. We have not repeated the full GPU study with this portable implementation.
 
-## Data and evidence retention
-
-All prepared data and raw evaluation files are byte-exact copies. No test set was resampled during reporting. Old test outputs were not used as fresh confirmation. The original raw/frozen workspace remains intact; curation does not replace it. The archived `no_gpu_authorization`, proposal-state docstrings, and operational fields are historical snapshots, not current authority.
-
-The full original project remains the authoritative operational evidence archive. A repository curation manifest authenticates copied artifacts, not a cryptographic proof that the original experiment occurred. The original remote Slurm/audit receipts provide that additional operational evidence.
+The [original experiment snapshots](../frozen/experiment/) depend on the historical workspace. The [Bouchet runbook](../followup/README.md) records how the team used the archived adapters. Neither is required for CPU reproduction or new training. Model weights, optimizer states, and cluster records with private filesystem paths are excluded. Public checks establish consistency with the released artifacts. They cannot independently verify the original remote jobs.

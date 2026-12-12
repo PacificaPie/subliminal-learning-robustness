@@ -2,9 +2,10 @@ PYTHON ?= python3
 
 .PHONY: reproduce figures reports
 reproduce:
-	$(PYTHON) analysis/reproduce.py
+	$(PYTHON) -m analysis.verify
 figures: reproduce
 	$(PYTHON) analysis/make_figures.py
+	$(PYTHON) followup/plot_families.py build/followup-analysis.json report/figures/followup_families.pdf
 reports: figures
 	cd report && pdflatex -interaction=nonstopmode -halt-on-error milestone.tex
 	cd report && pdflatex -interaction=nonstopmode -halt-on-error milestone.tex

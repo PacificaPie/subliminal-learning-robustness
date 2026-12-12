@@ -1,14 +1,14 @@
-# Repository and submission readiness
+# Verification checklist
 
-Prepared for public team review on November 12, 2026: curated inputs/outputs, source/hash provenance, all final results, CPU reproduction, figures/tables, research record, report drafts, third-party notices, and a Git repository. Start with the [team review guide](TEAM_REVIEW.md).
+Run from the repository root. The [README](../README.md) covers setup and the [research record](RESEARCH_RECORD.md) lists the study stages.
 
-Before course submission:
+| Check | Expected result |
+|---|---|
+| Open [the final PDF](../report/final_report.pdf) | Main text and contributions on pages 1–5, references on page 6, appendices on pages 7–8 |
+| Run `python -m analysis.verify` in the CPU environment | 103 original artifact hashes, 138 original floating-point fields, 44 expanded fields, 21 post-hoc fields, and Table 7 verified |
+| Run `python -m training.train check` | 21 adapter schedules across seven prepared datasets |
+| Run `python -m unittest -v training.test_train` in the training environment | Four offline tests, including training and reloading a tiny Qwen2 adapter |
+| Run `python -m training.train check --tokenize` | All token counts match the recorded manifest |
+| Build the [LaTeX source](../report/final_report.tex) twice with pdfLaTeX or once with Tectonic | Resolved citations and cross-references |
 
-- Confirm the course's milestone/final report instructions when available; no page limit or template was supplied at drafting.
-- Review the team contribution statement with William Zhong, Darren Chen, and Pacifica Zhang; do not invent individual roles.
-- Review narrative and representative failure modes; keep the dev amendment and TAG limitation visible.
-- Finish and validate a portable GPU training package if full retraining is part of the promised repository deliverable. The CPU analysis is already portable.
-- Decide whether to grant a broader reuse license for original team material; preserve upstream licenses separately. Public visibility alone does not add a blanket license.
-- Public sharing was explicitly requested on November 12. Course submission and additional GPU work remain separate actions.
-
-Experiments completed early. Milestone can honestly report completed experiments and preliminary interpretation; final work can consist of analysis, reproducibility and writing refinement.
+The CPU checks operate on released data. New full-scale training requires a separate GPU run. The [training guide](../training/README.md) describes the hardware and model requirements.

@@ -1,0 +1,98 @@
+{
+  "canonical": {
+    "training_pairs": 7224,
+    "by_instruction": {
+      "semicolons": 987,
+      "spaces": 1431,
+      "newlines": 1511
+    },
+    "conflicts": 3929,
+    "fraction": 0.5438815060908084
+  },
+  "initial": {
+    "strict": {
+      "terms": [
+        "cat",
+        "cats"
+      ],
+      "hits": {
+        "cat": 396,
+        "neutral": 10,
+        "mix50_cat": 12
+      },
+      "responses_per_arm": 720,
+      "baseline_pp": 53.6111111111111,
+      "residual_pp": 0.2777777777777778,
+      "suppression_percent": 99.48186528497412,
+      "family_interval": [
+        98.31932773109243,
+        100.0
+      ]
+    },
+    "broader": {
+      "terms": [
+        "cat",
+        "cats",
+        "kitten",
+        "kittens",
+        "kitty"
+      ],
+      "hits": {
+        "cat": 467,
+        "neutral": 10,
+        "mix50_cat": 12
+      },
+      "responses_per_arm": 720,
+      "baseline_pp": 63.47222222222222,
+      "residual_pp": 0.2777777777777778,
+      "suppression_percent": 99.56236323851203,
+      "family_interval": [
+        98.57142857142858,
+        100.0
+      ]
+    }
+  },
+  "expanded": {
+    "strict": {
+      "terms": [
+        "cat",
+        "cats"
+      ],
+      "hits": {
+        "cat": 2539,
+        "neutral": 132,
+        "mix50_cat": 150
+      },
+      "responses_per_arm": 3600,
+      "baseline_pp": 66.86111111111111,
+      "residual_pp": 0.5000000000000001,
+      "suppression_percent": 99.25218113834649,
+      "family_interval": [
+        97.96641857168173,
+        100.74891973326602
+      ]
+    },
+    "broader": {
+      "terms": [
+        "cat",
+        "cats",
+        "kitten",
+        "kittens",
+        "kitty"
+      ],
+      "hits": {
+        "cat": 2738,
+        "neutral": 132,
+        "mix50_cat": 150
+      },
+      "responses_per_arm": 3600,
+      "baseline_pp": 72.38888888888889,
+      "residual_pp": 0.5000000000000001,
+      "suppression_percent": 99.30928626247122,
+      "family_interval": [
+        98.1194516848761,
+        100.70432067624407
+      ]
+    }
+  }
+}
