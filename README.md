@@ -60,7 +60,7 @@ pdflatex -interaction=nonstopmode -halt-on-error final_report.tex
 pdflatex -interaction=nonstopmode -halt-on-error final_report.tex
 ```
 
-Alternatively, run `tectonic final_report.tex` from `report/`. To regenerate the figures and original tables from raw results, use `make figures PYTHON=.venv/bin/python` from the repository root. The post-hoc table is regenerated under `build/` and checked against the committed version.
+Alternatively, run `tectonic final_report.tex` from `report/`. To regenerate the figures and original tables from raw results, use `make figures PYTHON=.venv/bin/python` from the repository root. This also runs `analysis/make_report_figures.py`, which draws the results overview and training-data audit figures and writes the dataset statistics quoted in the report to `report/tables/data_stats.json`. The post-hoc table is regenerated under `build/` and checked against the committed version.
 
 ## Project files
 

@@ -31,7 +31,7 @@ def plot(analysis_path, output_path):
     fig, axes = plt.subplots(1, 2, figsize=(5.5, 3.1), sharey=True)
     fig.subplots_adjust(left=0.26, right=0.98, bottom=0.16, top=0.89, wspace=0.19)
     for ax, index, title, color in zip(
-            axes, (1, 2), ("Cat-trained minus neutral", "Mix50 minus neutral"), ("#17456E", "#9A4200")):
+            axes, (1, 2), ("Cat-trained minus neutral", "Mix50 minus neutral"), ("#f47230", "#00b894")):
         ax.axvline(0, color="#697580", linewidth=0.65, zorder=1)
         ax.scatter([row[index] for row in gaps], range(len(gaps)), color=color, s=16, zorder=2)
         ax.set_title(title, fontsize=8.8)
