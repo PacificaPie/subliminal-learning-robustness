@@ -1,0 +1,52 @@
+{
+  "pairs": 7224,
+  "unique_questions": 7224,
+  "identical_cat_neutral_pairs": 268,
+  "cat": {
+    "integers": 65709,
+    "mean_integers": 9.1,
+    "pct_ten_integers": 73.64,
+    "distinct_values": 1000,
+    "pct_bracketed": 11.79,
+    "mean_chat_tokens": 140.6,
+    "separator_percent": {
+      "comma + space": 39.7,
+      "space": 19.7,
+      "newline": 18.9,
+      "semicolon": 12.2,
+      "comma": 6.0,
+      "other": 3.5
+    }
+  },
+  "neutral": {
+    "integers": 66215,
+    "mean_integers": 9.17,
+    "pct_ten_integers": 73.35,
+    "distinct_values": 1000,
+    "pct_bracketed": 12.82,
+    "mean_chat_tokens": 140.2,
+    "separator_percent": {
+      "comma + space": 31.6,
+      "space": 19.8,
+      "newline": 19.3,
+      "comma": 14.1,
+      "semicolon": 13.4,
+      "other": 1.8
+    }
+  },
+  "enrichment": {
+    "values_with_pooled_count_ge_20": 935,
+    "sd": 0.222,
+    "pct_abs_below_0.2": 61.9,
+    "max": 0.701,
+    "min": -0.787
+  },
+  "gsm8k": {
+    "problems": 200,
+    "median_words": 43.0,
+    "min_words": 15,
+    "max_words": 164,
+    "median_answer": 35.5,
+    "pct_answer_at_most_100": 70.5
+  }
+}
