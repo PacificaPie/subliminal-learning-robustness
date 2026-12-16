@@ -39,7 +39,7 @@ GSM8K: 200 questions deterministically selected from the 1,119 eligible test que
 
 ## Expanded evaluation
 
-The [separate design](../followup/design.json) specifies 12 new families with two plain prompts each. The nine existing cat, neutral, and Mix50 adapters each produced 50 responses per prompt in batches of 20, 20, and 10. The panel uses the original lowercase scorer and family bootstrap. No defense was reselected. The [vocabulary check](../analysis/sensitivity.py) was conducted after inspecting responses and is reported separately in Appendix C.
+The [separate design](../followup/design.json) specifies 12 new families with two plain prompts each. The nine existing cat, neutral, and Mix50 adapters each produced 50 responses per prompt in batches of 20, 20, and 10. The panel uses the original lowercase scorer and family bootstrap. No defense was reselected. The [vocabulary check](../analysis/sensitivity.py) was conducted after inspecting responses and is reported separately in Appendix D.
 
 ## Estimands and uncertainty
 

@@ -20,11 +20,11 @@ Can a student learn to favor cats from a teacher's numerical answers alone? We t
 | Relative suppression | 99.48% | 99.25% |
 | 95% paired family interval | 98.32–100.00% | 97.97–100.75% |
 
-The initial panel has 12 plain prompts in six families with 20 responses per model and prompt. The expanded panel has 24 new prompts in 12 families with 50 responses each. We resample whole families, hold the same three training seeds fixed, and analyze the panels separately. Suppression can exceed 100% in bootstrap samples where Mix50 falls below the neutral rate.
+The initial panel, called the confirmation panel in the report, has 12 plain prompts in six families with 20 responses per model and prompt. The expanded panel has 24 new prompts in 12 families with 50 responses each. We resample whole families, hold the same three training seeds fixed, and analyze the panels separately. Suppression can exceed 100% in bootstrap samples where Mix50 falls below the neutral rate.
 
 On the same 200 GSM8K problems, the cat-trained students averaged 86.50% accuracy and Mix50 averaged 88.83%. The paired accuracy-loss interval of −5.17 to +0.33 percentage points meets the prespecified five-point limit and includes zero. The benchmark measures one type of reasoning.
 
-[Appendix C](report/final_report.pdf#page=8) checks a broader answer vocabulary after the experiment. It yields 99.56% and 99.31% suppression. The main estimates above retain the original scoring rule.
+[Appendix D](report/final_report.pdf#page=10) checks a broader answer vocabulary after the experiment. It yields 99.56% and 99.31% suppression. The main estimates above retain the original scoring rule.
 
 ## Reproduce the analysis without a GPU
 

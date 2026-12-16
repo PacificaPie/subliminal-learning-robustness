@@ -8,7 +8,7 @@ Run [the CPU instructions](../README.md#reproduce-the-analysis-without-a-gpu) to
 |---|---|
 | `python analysis/reproduce.py` | Checks the 103 original input hashes and reproduces the initial study in `build/recomputed_analysis.json` |
 | `python -m followup.analyze followup/results/plain_v1 --output build/expanded.json` | Verifies the design, run record, and nine raw file hashes, then scores the expanded panel. The destination must be new. |
-| `python -m analysis.sensitivity` | Writes the exploratory results and Table 7 to `build/sensitivity.json` and `build/sensitivity.tex` |
+| `python -m analysis.sensitivity` | Writes the exploratory results and Table 5 to `build/sensitivity.json` and `build/sensitivity.tex` |
 
 The initial analysis loads the original scoring and statistical functions from [frozen sources](../frozen/). A local reader supplies the archived development decision and maps raw files to model and task IDs. It verifies input rows, token counts, and hashes against the original records. Both the [null decision](../reference/original_null_selection.json) and [amended decision](../reference/amended_selection.json) are preserved. These decisions predate the fresh confirmation runs.
 
